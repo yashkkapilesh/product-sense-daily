@@ -1,0 +1,191 @@
+{
+  "id": "tiny-tap-targets",
+  "type": "flaw",
+  "title": "Fat fingers",
+  "prompt": "Which part of this email screen will people tap by mistake?",
+  "context": "An email app on a phone, shown at actual size. The icons are archive, delete, mark unread, move and more.",
+  "difficulty": 1,
+  "tags": [
+    "mobile",
+    "accessibility",
+    "touch"
+  ],
+  "mock": {
+    "frame": "phone",
+    "w": 240,
+    "h": 420,
+    "title": "An email reading screen",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 48,
+        "text": "Inbox",
+        "align": "start"
+      },
+      {
+        "t": "icon",
+        "x": 126,
+        "y": 18,
+        "w": 13
+      },
+      {
+        "t": "icon",
+        "x": 143,
+        "y": 18,
+        "w": 13
+      },
+      {
+        "t": "icon",
+        "x": 160,
+        "y": 18,
+        "w": 13
+      },
+      {
+        "t": "icon",
+        "x": 177,
+        "y": 18,
+        "w": 13
+      },
+      {
+        "t": "icon",
+        "x": 194,
+        "y": 18,
+        "w": 13
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 86,
+        "text": "Ana Ruiz",
+        "size": 14,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 106,
+        "text": "Launch checklist for Thursday",
+        "size": 13
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 124,
+        "text": "Today 09:14",
+        "size": 11,
+        "tone": "muted"
+      },
+      {
+        "t": "rule",
+        "x": 20,
+        "y": 140,
+        "w": 200
+      },
+      {
+        "t": "lines",
+        "x": 20,
+        "y": 160,
+        "w": 200,
+        "n": 6
+      },
+      {
+        "t": "lines",
+        "x": 20,
+        "y": 248,
+        "w": 200,
+        "n": 4
+      },
+      {
+        "t": "button",
+        "x": 20,
+        "y": 352,
+        "w": 200,
+        "h": 44,
+        "text": "Reply"
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 226,
+        "y": 100
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 166,
+        "y": 54
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 226,
+        "y": 200
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 226,
+        "y": 374
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The sender and subject"
+    },
+    {
+      "label": "B",
+      "text": "The row of action icons"
+    },
+    {
+      "label": "C",
+      "text": "The message body"
+    },
+    {
+      "label": "D",
+      "text": "The Reply button"
+    }
+  ],
+  "answer": 1,
+  "explanation": "B. Five unlabelled icons, each about 13 points wide with 4 points between them, sit side by side. A fingertip covers more than that, so \"delete\" gets tapped when \"archive\" was meant. Apple recommends touch targets of at least 44 by 44 points and Google 48 by 48. Unlabelled icons also make people guess. Keep the two common actions as large labelled buttons and move the rest into \"More\".",
+  "takeaway": "Touch targets are sized for fingers, not for the icon.",
+  "keyIdeas": [
+    {
+      "idea": "Targets are too small and too close",
+      "terms": [
+        "small",
+        "tiny",
+        "close together",
+        "spacing",
+        "44",
+        "48",
+        "tap target",
+        "touch target"
+      ]
+    },
+    {
+      "idea": "Unlabelled icons force guessing",
+      "terms": [
+        "label",
+        "unlabel",
+        "guess",
+        "meaning",
+        "ambiguous",
+        "icon"
+      ]
+    },
+    {
+      "idea": "Mis-taps on destructive actions",
+      "terms": [
+        "delete",
+        "mistake",
+        "accident",
+        "mis tap",
+        "mistap",
+        "wrong"
+      ]
+    }
+  ]
+}

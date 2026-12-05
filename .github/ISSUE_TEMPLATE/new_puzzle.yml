@@ -1,0 +1,25 @@
+name: New puzzle
+description: Propose a puzzle (which variant won, estimate the number, or spot the flaw).
+labels: [puzzle]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Which variant won, Estimate the number, Spot the flaw]
+    validations:
+      required: true
+  - type: textarea
+    id: puzzle
+    attributes:
+      label: The puzzle
+      description: Prompt, context, the options or facts, and the right answer.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why that answer is right
+      description: The explanation players will read, and a source or the arithmetic if it is an estimate. Fictional companies only.
+    validations:
+      required: true

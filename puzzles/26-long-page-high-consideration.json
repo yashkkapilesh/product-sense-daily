@@ -1,0 +1,270 @@
+{
+  "id": "long-page-high-consideration",
+  "type": "variant",
+  "title": "Short page, long page",
+  "prompt": "Which landing page produced more qualified demo requests?",
+  "context": "A security-software company sells contracts of around $40,000 a year to IT leaders, who answer to auditors. Paid search traffic was split between two landing pages.",
+  "difficulty": 3,
+  "tags": [
+    "landing-page",
+    "b2b",
+    "copy"
+  ],
+  "metric": "Demo requests accepted by sales as qualified",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Short and punchy",
+      "detail": "A headline, three benefit bullets and a demo form. Everything fits on one screen.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Short landing page",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 40,
+            "text": "Vaultline"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 76,
+            "text": "Stop breaches",
+            "size": 18,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 98,
+            "text": "before they start",
+            "size": 18,
+            "bold": true
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 126,
+            "on": true
+          },
+          {
+            "t": "lines",
+            "x": 34,
+            "y": 123,
+            "w": 150,
+            "n": 1
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 146,
+            "on": true
+          },
+          {
+            "t": "lines",
+            "x": 34,
+            "y": 143,
+            "w": 150,
+            "n": 1
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 166,
+            "on": true
+          },
+          {
+            "t": "lines",
+            "x": 34,
+            "y": 163,
+            "w": 150,
+            "n": 1
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 196,
+            "w": 188,
+            "h": 34,
+            "text": "Work email"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 240,
+            "w": 188,
+            "h": 38,
+            "text": "Book a demo"
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Long and thorough",
+      "detail": "The same headline, then how it works, compliance (SOC 2, ISO 27001), a customer quote, pricing approach, an FAQ, and the demo form repeated.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Long landing page",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 40,
+            "text": "Vaultline"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 66,
+            "text": "Stop breaches before they start",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 76,
+            "w": 188,
+            "h": 28,
+            "text": "Book a demo",
+            "size": 11
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 126,
+            "text": "How it works",
+            "size": 11,
+            "bold": true
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 134,
+            "w": 188,
+            "n": 2
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 172,
+            "text": "SOC 2 Type II · ISO 27001",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 196,
+            "text": "“Audit prep went from weeks",
+            "size": 11
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 211,
+            "text": "to two days.” CISO, Fenwick",
+            "size": 11
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 238,
+            "text": "Questions",
+            "size": 11,
+            "bold": true
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 250,
+            "w": 188
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 257,
+            "w": 150,
+            "n": 1
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 272,
+            "w": 188
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 279,
+            "w": 150,
+            "n": 1
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 294,
+            "w": 188
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 310,
+            "w": 188,
+            "h": 34,
+            "text": "Book a demo",
+            "size": 12
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. \"Shorter converts better\" holds for cheap, low-risk decisions. A $40,000 security purchase carries career risk for the buyer, who has to justify it to an auditor and a CFO. The long page answers those objections before the call: how it works, the certifications, proof from a peer and what happens next. It also pre-qualifies, so sales accepted more of the requests. Match the length of the page to the anxiety of the decision.",
+  "takeaway": "Page length should follow the weight of the decision, not a rule of thumb.",
+  "keyIdeas": [
+    {
+      "idea": "An expensive, risky decision needs more information",
+      "terms": [
+        "expensive",
+        "risk",
+        "high consideration",
+        "considered",
+        "enterprise",
+        "price",
+        "b2b",
+        "anxiety"
+      ]
+    },
+    {
+      "idea": "The page answers objections and builds trust",
+      "terms": [
+        "objection",
+        "trust",
+        "proof",
+        "compliance",
+        "soc",
+        "faq",
+        "case study",
+        "testimonial",
+        "quote"
+      ]
+    },
+    {
+      "idea": "Qualified leads, not just more leads",
+      "terms": [
+        "qualif",
+        "quality",
+        "pre qualif",
+        "better leads",
+        "sales accepted"
+      ]
+    }
+  ]
+}

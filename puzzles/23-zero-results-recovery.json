@@ -1,0 +1,197 @@
+{
+  "id": "zero-results-recovery",
+  "type": "variant",
+  "title": "Zero results",
+  "prompt": "Which search page led to more product views after a misspelled search?",
+  "context": "About one in ten searches in a sports shop's app contained a typo. The team tested what happens when a search matches nothing exactly.",
+  "difficulty": 1,
+  "tags": [
+    "search",
+    "ecommerce",
+    "discovery"
+  ],
+  "metric": "Searches followed by a product view",
+  "variants": [
+    {
+      "label": "A",
+      "name": "\"No results\"",
+      "detail": "A message, \"No results for runing shoes. Try a different search\", and the search box.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Search page with no results",
+        "elements": [
+          {
+            "t": "input",
+            "x": 16,
+            "y": 20,
+            "w": 188,
+            "h": 36,
+            "text": "runing shoes",
+            "tone": "ink"
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 150,
+            "text": "No results for",
+            "size": 13,
+            "bold": true,
+            "align": "middle"
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 168,
+            "text": "“runing shoes”",
+            "size": 13,
+            "bold": true,
+            "align": "middle"
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 192,
+            "text": "Try a different search.",
+            "size": 12,
+            "tone": "muted",
+            "align": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Corrected results",
+      "detail": "Results for \"running shoes\", with \"Search instead for runing shoes\" underneath and popular categories below.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Search page with corrected results",
+        "elements": [
+          {
+            "t": "input",
+            "x": 16,
+            "y": 20,
+            "w": 188,
+            "h": 36,
+            "text": "runing shoes",
+            "tone": "ink"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 82,
+            "text": "Showing results for running shoes",
+            "size": 11,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 98,
+            "text": "Search instead for runing shoes",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "image",
+            "x": 16,
+            "y": 114,
+            "w": 90,
+            "h": 80
+          },
+          {
+            "t": "image",
+            "x": 114,
+            "y": 114,
+            "w": 90,
+            "h": 80
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 202,
+            "w": 90,
+            "n": 2
+          },
+          {
+            "t": "lines",
+            "x": 114,
+            "y": 202,
+            "w": 90,
+            "n": 2
+          },
+          {
+            "t": "image",
+            "x": 16,
+            "y": 236,
+            "w": 90,
+            "h": 80
+          },
+          {
+            "t": "image",
+            "x": 114,
+            "y": 236,
+            "w": 90,
+            "h": 80
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 324,
+            "w": 90,
+            "n": 2
+          },
+          {
+            "t": "lines",
+            "x": 114,
+            "y": 324,
+            "w": 90,
+            "n": 2
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. A zero-results page is a dead end at a moment of clear intent: the shopper told you what they want. Correcting an obvious typo, and saying so with a way back to the literal search, keeps them moving. Showing the correction openly matters; silently changing someone's query confuses them when the results do not match what they typed.",
+  "takeaway": "Never answer clear intent with a dead end.",
+  "keyIdeas": [
+    {
+      "idea": "Zero results is a dead end",
+      "terms": [
+        "dead end",
+        "dead-end",
+        "nothing",
+        "empty",
+        "no results",
+        "stuck",
+        "bounce"
+      ]
+    },
+    {
+      "idea": "Correct the typo and say so",
+      "terms": [
+        "typo",
+        "spell",
+        "correct",
+        "did you mean",
+        "fuzzy",
+        "misspell"
+      ]
+    },
+    {
+      "idea": "The searcher has strong intent",
+      "terms": [
+        "intent",
+        "want",
+        "looking for",
+        "ready to buy",
+        "high intent"
+      ]
+    }
+  ]
+}

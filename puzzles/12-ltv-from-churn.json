@@ -1,0 +1,47 @@
+{
+  "id": "ltv-from-churn",
+  "type": "estimate",
+  "title": "What a customer is worth",
+  "prompt": "What is the lifetime gross profit of an average new customer?",
+  "context": "A bookkeeping app for freelancers bills monthly. Churn is steady across customer ages.",
+  "difficulty": 2,
+  "tags": [
+    "unit-economics",
+    "saas",
+    "churn"
+  ],
+  "given": [
+    "Average revenue per account: $60 a month",
+    "Gross margin: 80%",
+    "Monthly churn: 4% of customers cancel each month"
+  ],
+  "unit": "$",
+  "min": 0,
+  "max": 5000,
+  "step": 10,
+  "tolerance": 100,
+  "answer": 1200,
+  "explanation": "With steady churn the average lifetime is 1 / churn = 1 / 0.04 = 25 months. Gross profit per month is $60 x 80% = $48. Lifetime value = $48 x 25 = $1,200. Cutting churn from 4% to 3% raises it to $1,600, which is why retention work often beats price changes.",
+  "takeaway": "Lifetime is one over churn. Small churn cuts move lifetime value a lot.",
+  "keyIdeas": [
+    {
+      "idea": "Lifetime = 1 / churn",
+      "terms": [
+        "1 0 04",
+        "25 months",
+        "one over",
+        "lifetime",
+        "inverse"
+      ]
+    },
+    {
+      "idea": "Use gross margin, not revenue",
+      "terms": [
+        "margin",
+        "gross",
+        "48",
+        "profit"
+      ]
+    }
+  ]
+}

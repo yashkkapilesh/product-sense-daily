@@ -1,0 +1,189 @@
+{
+  "id": "vague-payment-error",
+  "type": "flaw",
+  "title": "Something went wrong",
+  "prompt": "The payment just failed. What is the problem with this screen?",
+  "context": "A ticketing app's payment step on a phone. The card was declined because the expiry date is in the past.",
+  "difficulty": 1,
+  "tags": [
+    "errors",
+    "checkout",
+    "copy"
+  ],
+  "mock": {
+    "frame": "phone",
+    "w": 240,
+    "h": 420,
+    "title": "A payment form showing an error",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 48,
+        "text": "Payment"
+      },
+      {
+        "t": "box",
+        "x": 20,
+        "y": 64,
+        "w": 200,
+        "h": 44,
+        "tone": "danger",
+        "r": 6
+      },
+      {
+        "t": "text",
+        "x": 32,
+        "y": 91,
+        "text": "Something went wrong.",
+        "size": 13,
+        "bold": true,
+        "tone": "danger"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 144,
+        "w": 200,
+        "h": 40,
+        "label": "Card number",
+        "text": "4242 4242 4242 4242",
+        "tone": "ink"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 212,
+        "w": 94,
+        "h": 40,
+        "label": "Expiry",
+        "text": "04/24",
+        "tone": "ink"
+      },
+      {
+        "t": "input",
+        "x": 126,
+        "y": 212,
+        "w": 94,
+        "h": 40,
+        "label": "CVC",
+        "text": "•••",
+        "tone": "ink"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 280,
+        "w": 200,
+        "h": 40,
+        "label": "Postcode",
+        "text": "N1 7GU",
+        "tone": "ink"
+      },
+      {
+        "t": "button",
+        "x": 20,
+        "y": 340,
+        "w": 200,
+        "h": 44,
+        "text": "Pay $48.00"
+      },
+      {
+        "t": "icon",
+        "x": 70,
+        "y": 395,
+        "w": 10,
+        "h": 12,
+        "r": 2
+      },
+      {
+        "t": "text",
+        "x": 86,
+        "y": 405,
+        "text": "Secure payment",
+        "size": 11,
+        "tone": "muted"
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 226,
+        "y": 86
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 226,
+        "y": 232
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 226,
+        "y": 362
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 52,
+        "y": 401
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The error message"
+    },
+    {
+      "label": "B",
+      "text": "The card fields"
+    },
+    {
+      "label": "C",
+      "text": "The pay button"
+    },
+    {
+      "label": "D",
+      "text": "The secure payment note"
+    }
+  ],
+  "answer": 0,
+  "explanation": "A. \"Something went wrong\" tells the person neither what happened nor what to do, and it sits away from the field that caused it, which is not highlighted. Most will retry the same card, fail again and leave. Say what happened and how to fix it, next to the field: \"This card expired in April 2024. Use another card or update the expiry date.\" Never blame the user, and keep what they typed.",
+  "takeaway": "An error message should say what happened and what to do next, where it happened.",
+  "keyIdeas": [
+    {
+      "idea": "The message is vague",
+      "terms": [
+        "vague",
+        "generic",
+        "unclear",
+        "what went wrong",
+        "not specific",
+        "unhelpful"
+      ]
+    },
+    {
+      "idea": "Say how to fix it",
+      "terms": [
+        "fix",
+        "what to do",
+        "next step",
+        "actionable",
+        "recover",
+        "expir"
+      ]
+    },
+    {
+      "idea": "Show it at the field",
+      "terms": [
+        "field",
+        "next to",
+        "highlight",
+        "inline",
+        "location",
+        "far"
+      ]
+    }
+  ]
+}

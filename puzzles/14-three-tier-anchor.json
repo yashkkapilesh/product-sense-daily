@@ -1,0 +1,292 @@
+{
+  "id": "three-tier-anchor",
+  "type": "variant",
+  "title": "Two plans or three",
+  "prompt": "Which pricing page earned more revenue per new subscriber?",
+  "context": "A scheduling app sold Basic at $9 and Pro at $19 a month. The team tested adding a Team plan at $49 with more seats and admin controls, and marking Pro as most popular.",
+  "difficulty": 2,
+  "tags": [
+    "pricing",
+    "packaging",
+    "saas"
+  ],
+  "metric": "Average monthly revenue per new subscriber",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Two plans",
+      "detail": "Basic $9 and Pro $19, side by side, equal weight.",
+      "mock": {
+        "frame": "desktop",
+        "w": 360,
+        "h": 220,
+        "title": "Two pricing cards",
+        "elements": [
+          {
+            "t": "box",
+            "x": 16,
+            "y": 20,
+            "w": 156,
+            "h": 180,
+            "tone": "line"
+          },
+          {
+            "t": "box",
+            "x": 188,
+            "y": 20,
+            "w": 156,
+            "h": 180,
+            "tone": "line"
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 48,
+            "text": "Basic",
+            "size": 13,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 82,
+            "text": "$9",
+            "size": 26,
+            "bold": true
+          },
+          {
+            "t": "lines",
+            "x": 30,
+            "y": 100,
+            "w": 120,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 30,
+            "y": 152,
+            "w": 128,
+            "h": 32,
+            "text": "Choose",
+            "tone": "secondary",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 202,
+            "y": 48,
+            "text": "Pro",
+            "size": 13,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 202,
+            "y": 82,
+            "text": "$19",
+            "size": 26,
+            "bold": true
+          },
+          {
+            "t": "lines",
+            "x": 202,
+            "y": 100,
+            "w": 120,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 202,
+            "y": 152,
+            "w": 128,
+            "h": 32,
+            "text": "Choose",
+            "tone": "secondary",
+            "size": 12
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Three plans, Pro highlighted",
+      "detail": "Basic $9, Pro $19 marked \"Most popular\", and Team $49. Pro sits in the middle with a filled button.",
+      "mock": {
+        "frame": "desktop",
+        "w": 360,
+        "h": 220,
+        "title": "Three pricing cards with the middle one highlighted",
+        "elements": [
+          {
+            "t": "box",
+            "x": 12,
+            "y": 30,
+            "w": 104,
+            "h": 170,
+            "tone": "line"
+          },
+          {
+            "t": "box",
+            "x": 128,
+            "y": 20,
+            "w": 104,
+            "h": 190,
+            "tone": "panel"
+          },
+          {
+            "t": "box",
+            "x": 244,
+            "y": 30,
+            "w": 104,
+            "h": 170,
+            "tone": "line"
+          },
+          {
+            "t": "text",
+            "x": 22,
+            "y": 56,
+            "text": "Basic",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 22,
+            "y": 86,
+            "text": "$9",
+            "size": 22,
+            "bold": true
+          },
+          {
+            "t": "lines",
+            "x": 22,
+            "y": 102,
+            "w": 80,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 22,
+            "y": 156,
+            "w": 84,
+            "h": 30,
+            "text": "Choose",
+            "tone": "secondary",
+            "size": 11
+          },
+          {
+            "t": "text",
+            "x": 138,
+            "y": 40,
+            "text": "Most popular",
+            "size": 10,
+            "bold": true,
+            "tone": "muted"
+          },
+          {
+            "t": "text",
+            "x": 138,
+            "y": 62,
+            "text": "Pro",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 138,
+            "y": 92,
+            "text": "$19",
+            "size": 22,
+            "bold": true
+          },
+          {
+            "t": "lines",
+            "x": 138,
+            "y": 108,
+            "w": 80,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 138,
+            "y": 166,
+            "w": 84,
+            "h": 30,
+            "text": "Choose",
+            "size": 11
+          },
+          {
+            "t": "text",
+            "x": 254,
+            "y": 56,
+            "text": "Team",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 254,
+            "y": 86,
+            "text": "$49",
+            "size": 22,
+            "bold": true
+          },
+          {
+            "t": "lines",
+            "x": 254,
+            "y": 102,
+            "w": 80,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 254,
+            "y": 156,
+            "w": 84,
+            "h": 30,
+            "text": "Choose",
+            "tone": "secondary",
+            "size": 11
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. With two plans, many buyers take the cheaper one. A higher third option changes the comparison: Pro now looks like the sensible middle (the compromise effect), and the few buyers who need Team pay more. The \"most popular\" label adds social proof. It works when the top plan is real and useful to someone; a fake decoy that nobody can sensibly buy erodes trust once people notice.",
+  "takeaway": "Prices are judged against their neighbours. Design the menu, not just the price.",
+  "keyIdeas": [
+    {
+      "idea": "A higher plan makes the middle look reasonable",
+      "terms": [
+        "anchor",
+        "compromise",
+        "middle",
+        "decoy",
+        "contrast",
+        "relative",
+        "compare"
+      ]
+    },
+    {
+      "idea": "\"Most popular\" is social proof",
+      "terms": [
+        "popular",
+        "social proof",
+        "recommend",
+        "highlight"
+      ]
+    },
+    {
+      "idea": "Some buyers do want the top plan",
+      "terms": [
+        "team plan",
+        "top tier",
+        "upsell",
+        "expansion",
+        "seats",
+        "higher plan"
+      ]
+    }
+  ]
+}

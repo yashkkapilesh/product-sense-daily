@@ -1,0 +1,50 @@
+{
+  "id": "support-staffing",
+  "type": "estimate",
+  "title": "Staffing the help desk",
+  "prompt": "How many full-time support agents does this load need?",
+  "context": "A fitness app is planning support for next quarter.",
+  "difficulty": 2,
+  "tags": [
+    "operations",
+    "support",
+    "capacity"
+  ],
+  "given": [
+    "50,000 weekly active users",
+    "2% of them contact support each week",
+    "Each ticket takes 12 minutes of agent time on average",
+    "An agent has 30 productive hours a week (after meetings, breaks and training)"
+  ],
+  "unit": "agents",
+  "min": 0,
+  "max": 20,
+  "step": 0.1,
+  "tolerance": 0.7,
+  "answer": 6.7,
+  "explanation": "50,000 x 2% = 1,000 tickets a week. 1,000 x 12 minutes = 12,000 minutes = 200 hours. 200 / 30 = 6.7 agents, so plan for 7 plus cover for holidays and peaks. Using 40 hours per agent instead of 30 would understaff the team by a quarter, the most common mistake in this sum.",
+  "takeaway": "Capacity plans live or die on the productive-hours assumption.",
+  "keyIdeas": [
+    {
+      "idea": "Tickets x handle time",
+      "terms": [
+        "1000",
+        "1 000",
+        "tickets",
+        "200 hours",
+        "12 minutes",
+        "handle"
+      ]
+    },
+    {
+      "idea": "Use productive hours, not paid hours",
+      "terms": [
+        "productive",
+        "30 hours",
+        "not 40",
+        "utili",
+        "shrinkage"
+      ]
+    }
+  ]
+}

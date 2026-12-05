@@ -1,0 +1,220 @@
+{
+  "id": "contextual-push-prompt",
+  "type": "variant",
+  "title": "Asking for notifications",
+  "prompt": "Which app got more people to allow notifications?",
+  "context": "A recipe app wants to send cooking reminders. On iOS the system permission dialog can be shown only once per install; after \"Don't Allow\" the person has to find the setting themselves.",
+  "difficulty": 1,
+  "tags": [
+    "mobile",
+    "permissions",
+    "retention"
+  ],
+  "metric": "New installs that allowed notifications",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Ask on first launch",
+      "detail": "The system dialog appears as soon as the app opens for the first time, before the person has seen a recipe.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "System notification dialog on first launch",
+        "elements": [
+          {
+            "t": "image",
+            "x": 16,
+            "y": 20,
+            "w": 188,
+            "h": 120
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 160,
+            "w": 188,
+            "n": 3
+          },
+          {
+            "t": "box",
+            "x": 0,
+            "y": 0,
+            "w": 220,
+            "h": 360,
+            "tone": "scrim",
+            "r": 0
+          },
+          {
+            "t": "box",
+            "x": 24,
+            "y": 118,
+            "w": 172,
+            "h": 124,
+            "tone": "line",
+            "r": 12
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 148,
+            "text": "“Simmer” would like",
+            "size": 12,
+            "bold": true,
+            "align": "middle"
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 164,
+            "text": "to send you notifications",
+            "size": 12,
+            "bold": true,
+            "align": "middle"
+          },
+          {
+            "t": "rule",
+            "x": 24,
+            "y": 196,
+            "w": 172
+          },
+          {
+            "t": "button",
+            "x": 24,
+            "y": 198,
+            "w": 86,
+            "h": 42,
+            "text": "Don’t Allow",
+            "tone": "ghost",
+            "size": 12
+          },
+          {
+            "t": "button",
+            "x": 110,
+            "y": 198,
+            "w": 86,
+            "h": 42,
+            "text": "Allow",
+            "tone": "ghost",
+            "size": 12
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Ask after the first save",
+      "detail": "After someone saves their first recipe, a card offers a reminder when it is time to cook. Only a yes shows the system dialog.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "In-app reminder offer after saving a recipe",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Saved"
+          },
+          {
+            "t": "image",
+            "x": 16,
+            "y": 58,
+            "w": 188,
+            "h": 96
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 178,
+            "text": "Saved to your cookbook",
+            "size": 14,
+            "bold": true
+          },
+          {
+            "t": "box",
+            "x": 16,
+            "y": 198,
+            "w": 188,
+            "h": 124,
+            "tone": "panel"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 222,
+            "text": "Want a nudge when it’s",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 238,
+            "text": "time to start cooking?",
+            "size": 12
+          },
+          {
+            "t": "button",
+            "x": 28,
+            "y": 254,
+            "w": 164,
+            "h": 32,
+            "text": "Remind me",
+            "size": 12
+          },
+          {
+            "t": "button",
+            "x": 28,
+            "y": 292,
+            "w": 164,
+            "h": 24,
+            "text": "Not now",
+            "tone": "link",
+            "size": 11
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. On first launch the person has no reason to say yes, and a no is close to permanent. After they save a recipe, the value of a reminder is obvious and the request is about their own plan. The soft ask in the app also protects the one-shot system dialog: people who tap \"Not now\" can be asked again later.",
+  "takeaway": "Ask for permission when the benefit is visible, and spend the one-shot system prompt only on a likely yes.",
+  "keyIdeas": [
+    {
+      "idea": "Ask in context, when the benefit is clear",
+      "terms": [
+        "context",
+        "value",
+        "benefit",
+        "relevant",
+        "after saving",
+        "moment",
+        "timing"
+      ]
+    },
+    {
+      "idea": "The system prompt is a one-shot",
+      "terms": [
+        "once",
+        "one shot",
+        "one time",
+        "permanent",
+        "can not ask",
+        "cannot ask",
+        "settings"
+      ]
+    },
+    {
+      "idea": "A soft ask filters for a likely yes",
+      "terms": [
+        "soft",
+        "pre prompt",
+        "preprompt",
+        "not now",
+        "priming",
+        "explain"
+      ]
+    }
+  ]
+}

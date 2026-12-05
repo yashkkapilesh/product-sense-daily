@@ -1,0 +1,25 @@
+{
+  "name": "product-sense-daily",
+  "version": "0.1.0",
+  "description": "One product-sense puzzle a day for PMs: guess which variant won, estimate the number, spot the flaw on a drawn screen. A static web app with local streaks, deterministic scoring and spoiler-free share text, plus a CLI to validate puzzles and build the site.",
+  "type": "module",
+  "bin": { "product-sense-daily": "bin/product-sense-daily.js" },
+  "exports": { ".": "./src/index.js", "./card": "./src/render/card.js", "./package.json": "./package.json" },
+  "files": ["bin/", "src/", "web/", "puzzles/", "skill/", "examples/history.json", "README.md", "LICENSE", "CHANGELOG.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/lint.js",
+    "demo": "node bin/product-sense-daily.js demo",
+    "validate": "node bin/product-sense-daily.js validate",
+    "build": "node bin/product-sense-daily.js build",
+    "examples": "node scripts/build-examples.js",
+    "web": "node bin/product-sense-daily.js web"
+  },
+  "keywords": ["product-management", "product-sense", "daily-puzzle", "pm-interview", "ux", "experimentation", "game", "static-site", "cli", "deterministic", "local-first"],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/yashkkapilesh/product-sense-daily.git" },
+  "bugs": { "url": "https://github.com/yashkkapilesh/product-sense-daily/issues" },
+  "homepage": "https://github.com/yashkkapilesh/product-sense-daily#readme"
+}

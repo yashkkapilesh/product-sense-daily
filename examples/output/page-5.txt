@@ -1,0 +1,22 @@
+
+  product-sense-daily  Page 5, Saturday 5 December 2026
+
+  Which variant won?  The billing toggle  difficulty 1 of 3
+  Which pricing page sold more annual plans?
+
+  A design-tool startup tested the billing toggle on its pricing page with
+  new visitors. Prices were the same in both: $15 a month billed monthly, or
+  $12 a month billed yearly ($144).
+
+  Decided by: Share of new subscriptions on yearly billing
+
+  A  Monthly selected
+     The toggle starts on Monthly and shows $15. Visitors switch to Yearly
+     to see the lower monthly equivalent.
+
+  B  Yearly selected
+     The toggle starts on Yearly: $12 a month, billed $144 a year, with
+     "save 20%" next to the price. Monthly is one tap away.
+
+  Answer with: product-sense-daily --date 2026-12-05 --answer A --why "..."
+

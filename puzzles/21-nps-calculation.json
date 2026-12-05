@@ -1,0 +1,50 @@
+{
+  "id": "nps-calculation",
+  "type": "estimate",
+  "title": "Reading the survey",
+  "prompt": "What is the Net Promoter Score of this survey?",
+  "context": "A food-delivery app ran its quarterly \"How likely are you to recommend us?\" survey (0 to 10).",
+  "difficulty": 1,
+  "tags": [
+    "research",
+    "surveys",
+    "metrics"
+  ],
+  "given": [
+    "400 responses in total",
+    "180 people answered 9 or 10 (promoters)",
+    "120 people answered 7 or 8 (passives)",
+    "100 people answered 0 to 6 (detractors)"
+  ],
+  "unit": "pts",
+  "min": -100,
+  "max": 100,
+  "step": 1,
+  "tolerance": 3,
+  "answer": 20,
+  "explanation": "NPS = % promoters minus % detractors. 180 / 400 = 45% promoters; 100 / 400 = 25% detractors. 45 - 25 = 20. Passives count in the total but in neither group, which is why moving a 6 to a 7 changes the score while moving a 7 to an 8 does not.",
+  "takeaway": "Know how a metric is built before you try to move it.",
+  "keyIdeas": [
+    {
+      "idea": "Promoters minus detractors",
+      "terms": [
+        "minus",
+        "subtract",
+        "promoters",
+        "detractors",
+        "45",
+        "25"
+      ]
+    },
+    {
+      "idea": "Passives count only in the total",
+      "terms": [
+        "passive",
+        "ignore",
+        "neither",
+        "total",
+        "denominator"
+      ]
+    }
+  ]
+}

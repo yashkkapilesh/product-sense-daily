@@ -1,0 +1,243 @@
+{
+  "id": "price-without-period",
+  "type": "flaw",
+  "title": "Twelve dollars for what?",
+  "prompt": "Which part of this pricing page will cause the most confused customers?",
+  "context": "A team wiki's pricing page. Prices are per user per month, billed annually; a footnote says so at the bottom of the page.",
+  "difficulty": 2,
+  "tags": [
+    "pricing",
+    "copy",
+    "trust"
+  ],
+  "mock": {
+    "frame": "desktop",
+    "w": 480,
+    "h": 270,
+    "title": "A three-plan pricing page",
+    "elements": [
+      {
+        "t": "text",
+        "x": 240,
+        "y": 30,
+        "text": "Simple pricing for every team",
+        "size": 16,
+        "bold": true,
+        "align": "middle"
+      },
+      {
+        "t": "box",
+        "x": 20,
+        "y": 48,
+        "w": 140,
+        "h": 190,
+        "tone": "line"
+      },
+      {
+        "t": "box",
+        "x": 170,
+        "y": 48,
+        "w": 140,
+        "h": 190,
+        "tone": "line"
+      },
+      {
+        "t": "box",
+        "x": 320,
+        "y": 48,
+        "w": 140,
+        "h": 190,
+        "tone": "line"
+      },
+      {
+        "t": "text",
+        "x": 34,
+        "y": 74,
+        "text": "Starter",
+        "size": 13,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 184,
+        "y": 74,
+        "text": "Team",
+        "size": 13,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 334,
+        "y": 74,
+        "text": "Business",
+        "size": 13,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 34,
+        "y": 112,
+        "text": "$0",
+        "size": 28,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 184,
+        "y": 112,
+        "text": "$12",
+        "size": 28,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 334,
+        "y": 112,
+        "text": "$29",
+        "size": 28,
+        "bold": true
+      },
+      {
+        "t": "lines",
+        "x": 34,
+        "y": 132,
+        "w": 110,
+        "n": 4
+      },
+      {
+        "t": "lines",
+        "x": 184,
+        "y": 132,
+        "w": 110,
+        "n": 4
+      },
+      {
+        "t": "lines",
+        "x": 334,
+        "y": 132,
+        "w": 110,
+        "n": 4
+      },
+      {
+        "t": "button",
+        "x": 34,
+        "y": 192,
+        "w": 112,
+        "h": 32,
+        "text": "Start free",
+        "tone": "secondary",
+        "size": 12
+      },
+      {
+        "t": "button",
+        "x": 184,
+        "y": 192,
+        "w": 112,
+        "h": 32,
+        "text": "Choose Team",
+        "size": 12
+      },
+      {
+        "t": "button",
+        "x": 334,
+        "y": 192,
+        "w": 112,
+        "h": 32,
+        "text": "Choose Business",
+        "tone": "secondary",
+        "size": 12
+      },
+      {
+        "t": "text",
+        "x": 240,
+        "y": 258,
+        "text": "* per user per month, billed annually",
+        "size": 9,
+        "tone": "faint",
+        "align": "middle"
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 14,
+        "y": 70
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 14,
+        "y": 104
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 14,
+        "y": 146
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 14,
+        "y": 208
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The plan names"
+    },
+    {
+      "label": "B",
+      "text": "The prices"
+    },
+    {
+      "label": "C",
+      "text": "The feature lists"
+    },
+    {
+      "label": "D",
+      "text": "The plan buttons"
+    }
+  ],
+  "answer": 1,
+  "explanation": "B. \"$12\" says nothing about what it buys. It is per user, per month, and billed a year at a time, so a 10-person team pays $1,440 up front. That fact lives in a faint footnote far from the number. Buyers who miss it feel tricked at checkout, abandon, or ask for refunds. Put the unit next to the price (\"$12 per user / month, billed yearly\") and show the total at checkout.",
+  "takeaway": "A price without its unit is a surprise waiting to happen.",
+  "keyIdeas": [
+    {
+      "idea": "The price is missing its unit",
+      "terms": [
+        "per user",
+        "per month",
+        "unit",
+        "period",
+        "billed",
+        "annual",
+        "yearly"
+      ]
+    },
+    {
+      "idea": "The footnote is faint and far away",
+      "terms": [
+        "footnote",
+        "small print",
+        "fine print",
+        "faint",
+        "hidden",
+        "asterisk"
+      ]
+    },
+    {
+      "idea": "Surprise at checkout breaks trust",
+      "terms": [
+        "surprise",
+        "trust",
+        "refund",
+        "checkout",
+        "mislead",
+        "tricked",
+        "confus"
+      ]
+    }
+  ]
+}

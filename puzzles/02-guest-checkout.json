@@ -1,0 +1,195 @@
+{
+  "id": "guest-checkout",
+  "type": "variant",
+  "title": "The account wall",
+  "prompt": "Which checkout turned more visitors into orders?",
+  "context": "A home-goods shop tested its checkout for four weeks on a 50/50 split of traffic. Prices, shipping and payment methods were identical. Only the first checkout screen changed.",
+  "difficulty": 1,
+  "tags": [
+    "checkout",
+    "conversion",
+    "ecommerce"
+  ],
+  "metric": "Completed orders per checkout start",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Sign in or register",
+      "detail": "The first screen asks returning shoppers to sign in and new shoppers to create an account before they can enter an address.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Checkout that starts with sign in or create account",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Checkout"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 80,
+            "text": "Sign in to continue",
+            "size": 15,
+            "bold": true
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 110,
+            "w": 188,
+            "h": 34,
+            "label": "Email",
+            "text": "you@example.com"
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 166,
+            "w": 188,
+            "h": 34,
+            "label": "Password",
+            "text": "••••••••"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 214,
+            "w": 188,
+            "h": 38,
+            "text": "Sign in"
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 282,
+            "text": "New here?",
+            "size": 12,
+            "tone": "muted",
+            "align": "middle"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 294,
+            "w": 188,
+            "h": 38,
+            "text": "Create an account",
+            "tone": "secondary"
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Continue as guest",
+      "detail": "The first screen asks for an email and a delivery address. A \"Save my details\" box creates an account after payment, if the shopper wants one.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Checkout that starts with email and address",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Checkout"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 80,
+            "text": "Where to send it?",
+            "size": 15,
+            "bold": true
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 110,
+            "w": 188,
+            "h": 34,
+            "label": "Email",
+            "text": "you@example.com"
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 166,
+            "w": 188,
+            "h": 34,
+            "label": "Delivery address",
+            "text": "12 Harbour Road"
+          },
+          {
+            "t": "check",
+            "x": 16,
+            "y": 216,
+            "text": "Save my details for next time"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 248,
+            "w": 188,
+            "h": 38,
+            "text": "Continue to payment"
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 312,
+            "text": "Checking out as a guest",
+            "size": 11,
+            "tone": "muted",
+            "align": "middle"
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. A registration wall puts a decision, a password and a moment of doubt (\"why do they need this?\") at the point of highest intent. First-time buyers abandon there, and returning buyers who forgot their password leave too. Offering the account after the order, with the details already filled in, keeps the value of accounts without taxing the purchase. It is one of the most repeated findings in checkout usability research.",
+  "takeaway": "Ask for commitment after the value moment, not in front of it.",
+  "keyIdeas": [
+    {
+      "idea": "Registration adds friction at peak intent",
+      "terms": [
+        "friction",
+        "password",
+        "register",
+        "registration",
+        "account",
+        "sign up",
+        "signup",
+        "barrier",
+        "extra step",
+        "wall"
+      ]
+    },
+    {
+      "idea": "The account can be offered after purchase",
+      "terms": [
+        "after",
+        "post purchase",
+        "optional",
+        "later",
+        "save my details"
+      ]
+    },
+    {
+      "idea": "New buyers are hit hardest",
+      "terms": [
+        "first time",
+        "new customer",
+        "new buyer",
+        "new shopper",
+        "trust"
+      ]
+    }
+  ]
+}

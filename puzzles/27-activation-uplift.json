@@ -1,0 +1,51 @@
+{
+  "id": "activation-uplift",
+  "type": "estimate",
+  "title": "The onboarding change",
+  "prompt": "How many more people from each weekly cohort are still active in week 8?",
+  "context": "A budgeting app found that people who link a bank account in their first 7 days retain far better. A new onboarding flow raises that linking rate.",
+  "difficulty": 3,
+  "tags": [
+    "activation",
+    "retention",
+    "onboarding"
+  ],
+  "given": [
+    "2,000 sign-ups a week",
+    "Linking in week 1 goes from 30% to 36% of sign-ups",
+    "Week-8 retention: 60% for people who linked, 10% for people who did not",
+    "Assume the new linkers retain like the old ones"
+  ],
+  "unit": "people",
+  "min": 0,
+  "max": 300,
+  "step": 1,
+  "tolerance": 8,
+  "answer": 60,
+  "explanation": "Before: 600 linked x 60% + 1,400 not linked x 10% = 360 + 140 = 500. After: 720 x 60% + 1,280 x 10% = 432 + 128 = 560. That is 60 more retained people a week. The shortcut: 120 extra linkers each gain 50 points of retention (60% - 10%) = 60. The stated assumption is the risk: people nudged into linking may be less motivated than people who linked on their own.",
+  "takeaway": "Value an activation change by the retention gap it closes, and question the \"they will behave the same\" assumption.",
+  "keyIdeas": [
+    {
+      "idea": "Extra linkers times the retention gap",
+      "terms": [
+        "120",
+        "gap",
+        "50 point",
+        "50 percent",
+        "difference",
+        "extra"
+      ]
+    },
+    {
+      "idea": "Correlation may not be causation",
+      "terms": [
+        "caus",
+        "correlat",
+        "selection",
+        "motivat",
+        "assumption",
+        "same"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "inverted-hierarchy",
+  "type": "flaw",
+  "title": "Save or discard",
+  "prompt": "What on this screen will make people lose their changes?",
+  "context": "A profile editor in a hiring app. The person has just rewritten their headline and bio.",
+  "difficulty": 2,
+  "tags": [
+    "buttons",
+    "visual-hierarchy",
+    "forms"
+  ],
+  "mock": {
+    "frame": "phone",
+    "w": 240,
+    "h": 420,
+    "title": "A profile edit screen with two buttons",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 48,
+        "text": "Edit profile"
+      },
+      {
+        "t": "text",
+        "x": 22,
+        "y": 31,
+        "text": "‹",
+        "size": 22,
+        "tone": "muted"
+      },
+      {
+        "t": "image",
+        "x": 90,
+        "y": 64,
+        "w": 60,
+        "h": 60,
+        "r": 30
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 156,
+        "w": 200,
+        "h": 38,
+        "label": "Headline",
+        "text": "Product designer, fintech",
+        "tone": "ink"
+      },
+      {
+        "t": "box",
+        "x": 20,
+        "y": 222,
+        "w": 200,
+        "h": 88,
+        "tone": "line",
+        "r": 6
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 216,
+        "text": "Bio",
+        "size": 11,
+        "tone": "muted",
+        "bold": true
+      },
+      {
+        "t": "lines",
+        "x": 30,
+        "y": 236,
+        "w": 180,
+        "n": 4
+      },
+      {
+        "t": "button",
+        "x": 20,
+        "y": 334,
+        "w": 200,
+        "h": 44,
+        "text": "Discard changes",
+        "tone": "primary"
+      },
+      {
+        "t": "button",
+        "x": 20,
+        "y": 384,
+        "w": 200,
+        "h": 26,
+        "text": "Save",
+        "tone": "link",
+        "size": 12
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 162,
+        "y": 74
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 226,
+        "y": 175
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 226,
+        "y": 372
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 50,
+        "y": 24
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The profile photo"
+    },
+    {
+      "label": "B",
+      "text": "The headline and bio fields"
+    },
+    {
+      "label": "C",
+      "text": "The two buttons at the bottom"
+    },
+    {
+      "label": "D",
+      "text": "The back arrow"
+    }
+  ],
+  "answer": 2,
+  "explanation": "C. The visual weight is upside down. \"Discard changes\", the action that destroys work, is the big filled button where the eye and thumb go first; \"Save\", the thing the person came to do, is a small link. People hit the prominent button on autopilot. Make Save the primary button, make Discard secondary, and ask before throwing edits away (or keep a draft).",
+  "takeaway": "The most likely action gets the most weight. Destructive actions never look primary.",
+  "keyIdeas": [
+    {
+      "idea": "The hierarchy is inverted",
+      "terms": [
+        "hierarchy",
+        "prominent",
+        "primary",
+        "emphasis",
+        "weight",
+        "inverted",
+        "upside down"
+      ]
+    },
+    {
+      "idea": "Destructive action is the easy one",
+      "terms": [
+        "discard",
+        "destructive",
+        "lose",
+        "lost",
+        "autopilot",
+        "accident"
+      ]
+    },
+    {
+      "idea": "Protect the work",
+      "terms": [
+        "confirm",
+        "draft",
+        "undo",
+        "autosave",
+        "warn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "product-sense-daily",
+  "description": "A daily product-sense puzzle for PMs. Guess which variant won, estimate the metric, spot the flaw on a drawn screen. 30 hand-written puzzles, one per date, deterministic scoring, local streaks, spoiler-free share text. Static web app plus a zero-dependency Node CLI. No login, no tracking.",
+  "topics": ["product-management", "product-sense", "daily-puzzle", "pm-interview", "ux-design", "ab-testing", "game", "static-site", "nodejs", "cli", "local-first", "deterministic"],
+  "homepage": ""
+}

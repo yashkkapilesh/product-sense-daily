@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="A daily product-sense puzzle for PMs: guess which variant won, estimate the number, spot the flaw. One page a day, scored locally.">
+<title>Product Sense Daily: one product puzzle a day</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E63946'/%3E%3Crect x='6' y='7' width='20' height='19' fill='%23fff'/%3E%3Crect x='6' y='7' width='20' height='5' fill='%23111'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<a class="skip" href="#puzzle">Skip to the puzzle</a>
+<header class="band">
+  <div class="wrap top">
+    <span class="mark">product-sense-daily</span>
+    <span class="privacy">Scored in this tab. Your answers stay in this browser.</span>
+    <button type="button" class="theme" id="theme" aria-label="Switch colour theme">Dark</button>
+  </div>
+  <div class="wrap lead">
+    <div class="sheet" aria-hidden="true">
+      <div class="sheet-head"><span id="sMonth"></span></div>
+      <div class="sheet-body">
+        <span class="sheet-dow" id="sDow"></span>
+        <span class="sheet-num" id="sNum"></span>
+        <span class="sheet-page" id="sPage"></span>
+      </div>
+    </div>
+    <div class="side">
+      <p class="dateline" id="dateline"></p>
+      <dl class="figures" aria-live="polite">
+        <div class="fig hero"><dt>Day streak</dt><dd id="fStreak">0</dd></div>
+        <div class="fig"><dt>Best</dt><dd id="fBest">0</dd></div>
+        <div class="fig"><dt>Pages played</dt><dd id="fPlayed">0</dd></div>
+        <div class="fig"><dt>Hit rate</dt><dd id="fRate">-</dd></div>
+      </dl>
+      <nav aria-label="The last seven days">
+        <ol class="stubs" id="stubs"></ol>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="puzzle" tabindex="-1">
+  <p class="notice" id="notice" role="status" hidden></p>
+  <p class="kind" id="kind"></p>
+  <h1 id="prompt"></h1>
+  <p class="context" id="context"></p>
+
+  <div class="work">
+    <div class="picture" id="picture"></div>
+    <form class="answer" id="form" novalidate>
+      <fieldset id="choices" class="choices"><legend id="legend" class="lbl"></legend></fieldset>
+      <div class="estimate" id="estimate" hidden>
+        <label for="guess" class="lbl" id="guessLabel">Your estimate</label>
+        <div class="guess-row">
+          <input id="guess" type="text" inputmode="decimal" autocomplete="off" spellcheck="false">
+          <span class="unit" id="unit"></span>
+        </div>
+        <input id="slider" type="range" aria-label="Estimate slider">
+        <p class="hint" id="range"></p>
+      </div>
+      <label for="why" class="lbl why-l">Why? <span class="opt">optional, checked against the key ideas once you answer</span></label>
+      <textarea id="why" rows="3" maxlength="2000" placeholder="One or two sentences of reasoning"></textarea>
+      <p class="error" id="error" role="alert" hidden></p>
+      <button type="submit" class="btn primary" id="lock">Lock in my answer</button>
+      <p class="hint">One answer per page. Keys: A to D pick an option, Enter locks it in.</p>
+    </form>
+  </div>
+
+  <section class="reveal" id="reveal" hidden aria-labelledby="verdict" tabindex="-1">
+    <div class="verdict-row">
+      <span class="mk-big" id="vMark" aria-hidden="true"></span>
+      <div>
+        <h2 id="verdict"></h2>
+        <p class="vline" id="vline"></p>
+      </div>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>Why</h3>
+        <p id="explanation"></p>
+        <p class="takeaway" id="takeaway"></p>
+      </div>
+      <div>
+        <h3>Your reasoning</h3>
+        <ul class="ideas" id="ideas"></ul>
+        <p class="hint" id="ideasNote"></p>
+      </div>
+    </div>
+    <div class="share">
+      <h3>Share without spoilers</h3>
+      <textarea id="shareText" class="mono" rows="4" readonly aria-label="Share text"></textarea>
+      <div class="actions">
+        <button type="button" class="btn primary" id="copy">Copy share text</button>
+        <button type="button" class="btn" id="card">Download card</button>
+        <button type="button" class="btn" id="badge">Copy README badge</button>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+      <p class="hint" id="next"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="lockup"><b>product-sense-daily</b><span>Part of the PM tools family</span><a href="https://github.com/yashkkapilesh/product-sense-daily">github.com/yashkkapilesh/product-sense-daily</a></div>
+  <p class="priv">Thirty hand-written puzzles, one per day, the same for everyone on the same date. Scoring is deterministic and runs in this page; your history is kept in this browser's local storage and nowhere else. <button type="button" class="linkish" id="clear">Clear my history</button></p>
+</footer>
+<script>/*JS*/</script>
+</body>
+</html>

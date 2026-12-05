@@ -1,0 +1,192 @@
+{
+  "id": "double-negative-toggle",
+  "type": "flaw",
+  "title": "On means off",
+  "prompt": "Which setting is most likely to be set wrong?",
+  "context": "The settings screen of a banking app. The person wants to make sure they hear about large payments.",
+  "difficulty": 2,
+  "tags": [
+    "settings",
+    "copy",
+    "controls"
+  ],
+  "mock": {
+    "frame": "phone",
+    "w": 240,
+    "h": 420,
+    "title": "A settings screen with toggles",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 48,
+        "text": "Settings"
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 84,
+        "text": "Account",
+        "size": 12,
+        "tone": "muted",
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 114,
+        "text": "Maya Chen",
+        "size": 14
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 132,
+        "text": "maya@northwind.io",
+        "size": 11,
+        "tone": "muted"
+      },
+      {
+        "t": "rule",
+        "x": 20,
+        "y": 148,
+        "w": 200
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 180,
+        "text": "Alerts",
+        "size": 12,
+        "tone": "muted",
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 212,
+        "text": "Disable payment alerts",
+        "size": 13
+      },
+      {
+        "t": "toggle",
+        "x": 176,
+        "y": 198,
+        "on": true
+      },
+      {
+        "t": "rule",
+        "x": 20,
+        "y": 232,
+        "w": 200
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 262,
+        "text": "Dark mode",
+        "size": 14
+      },
+      {
+        "t": "toggle",
+        "x": 176,
+        "y": 248,
+        "on": false
+      },
+      {
+        "t": "rule",
+        "x": 20,
+        "y": 282,
+        "w": 200
+      },
+      {
+        "t": "button",
+        "x": 20,
+        "y": 348,
+        "w": 200,
+        "h": 40,
+        "text": "Sign out",
+        "tone": "link",
+        "size": 14
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 226,
+        "y": 120
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 228,
+        "y": 208
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 228,
+        "y": 258
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 226,
+        "y": 368
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The account details"
+    },
+    {
+      "label": "B",
+      "text": "The payment alerts toggle"
+    },
+    {
+      "label": "C",
+      "text": "The dark mode toggle"
+    },
+    {
+      "label": "D",
+      "text": "The sign out link"
+    }
+  ],
+  "answer": 1,
+  "explanation": "B. \"Disable payment alerts\" with the switch on means alerts are off: a double negative. People scan for the word \"alerts\" and read the switch position as on or off, so many will think alerts are on when they are not, and miss a large payment. Name toggles positively for the thing they control (\"Payment alerts\") so that on means on.",
+  "takeaway": "Name a toggle after what it turns on. On should mean on.",
+  "keyIdeas": [
+    {
+      "idea": "Double negative",
+      "terms": [
+        "double negative",
+        "negative",
+        "disable",
+        "confus",
+        "opposite",
+        "on means off"
+      ]
+    },
+    {
+      "idea": "Name toggles positively",
+      "terms": [
+        "positive",
+        "payment alerts",
+        "rename",
+        "on means on",
+        "label"
+      ]
+    },
+    {
+      "idea": "People scan, they do not parse",
+      "terms": [
+        "scan",
+        "skim",
+        "glance",
+        "quick",
+        "misread"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "inline-validation",
+  "type": "variant",
+  "title": "When errors appear",
+  "prompt": "Which account-opening form did more people finish?",
+  "context": "A banking app's account form has nine fields, including a date of birth and a password with rules. The team tested when and where errors are shown. Everything else was the same.",
+  "difficulty": 2,
+  "tags": [
+    "forms",
+    "onboarding",
+    "fintech"
+  ],
+  "metric": "Forms submitted successfully per form started",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Errors on submit",
+      "detail": "Fields are checked when the person taps Create account. Errors are listed in a box at the top of the form.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Form with an error summary at the top",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Open an account"
+          },
+          {
+            "t": "box",
+            "x": 16,
+            "y": 56,
+            "w": 188,
+            "h": 46,
+            "tone": "danger",
+            "r": 6
+          },
+          {
+            "t": "text",
+            "x": 26,
+            "y": 75,
+            "text": "Please fix 3 errors",
+            "size": 12,
+            "bold": true,
+            "tone": "danger"
+          },
+          {
+            "t": "text",
+            "x": 26,
+            "y": 92,
+            "text": "Check the fields below.",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 134,
+            "w": 188,
+            "h": 34,
+            "label": "Full name",
+            "text": "Maya Chen",
+            "tone": "ink"
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 192,
+            "w": 188,
+            "h": 34,
+            "label": "Date of birth",
+            "text": "31/02/1990",
+            "tone": "ink"
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 250,
+            "w": 188,
+            "h": 34,
+            "label": "Password",
+            "text": "••••••",
+            "tone": "ink"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 304,
+            "w": 188,
+            "h": 38,
+            "text": "Create account"
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Errors as you go",
+      "detail": "Each field is checked when the person leaves it. The message sits directly under the field, and a valid field gets a tick.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Form with messages under each field",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Open an account"
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 72,
+            "w": 188,
+            "h": 34,
+            "label": "Full name",
+            "text": "Maya Chen",
+            "tone": "ink"
+          },
+          {
+            "t": "check",
+            "x": 180,
+            "y": 81,
+            "on": true
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 130,
+            "w": 188,
+            "h": 34,
+            "label": "Date of birth",
+            "text": "31/02/1990",
+            "tone": "ink"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 180,
+            "text": "That date does not exist",
+            "size": 11,
+            "tone": "danger"
+          },
+          {
+            "t": "input",
+            "x": 16,
+            "y": 210,
+            "w": 188,
+            "h": 34,
+            "label": "Password",
+            "text": "••••••",
+            "tone": "ink"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 260,
+            "text": "8 or more characters, 1 number",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 304,
+            "w": 188,
+            "h": 38,
+            "text": "Create account"
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. When the message sits under the field and appears as soon as the person moves on, they fix one thing while it is still in their head. A summary at the top after submitting makes them hunt for the field, scroll and retype, and some give up. Published form-usability studies have found higher completion and fewer errors with inline validation. The timing matters: check when the person leaves a field, not on every keystroke, or \"invalid email\" shouts at them after one letter.",
+  "takeaway": "Put feedback where the problem is, at the moment it can be fixed.",
+  "keyIdeas": [
+    {
+      "idea": "The error sits next to the field",
+      "terms": [
+        "next to",
+        "under the field",
+        "beside",
+        "inline",
+        "near",
+        "location",
+        "where"
+      ]
+    },
+    {
+      "idea": "Immediate feedback means less rework",
+      "terms": [
+        "immediate",
+        "instant",
+        "real time",
+        "realtime",
+        "as you go",
+        "early",
+        "rework",
+        "retype"
+      ]
+    },
+    {
+      "idea": "Validate on leaving a field, not every keystroke",
+      "terms": [
+        "blur",
+        "keystroke",
+        "leave",
+        "leaving",
+        "typing",
+        "premature"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "trial-funnel",
+  "type": "estimate",
+  "title": "From visit to paid",
+  "prompt": "How many new paying customers does a month of pricing-page traffic produce?",
+  "context": "A note-taking app's pricing page is the only way into a trial. Use the funnel below.",
+  "difficulty": 1,
+  "tags": [
+    "funnel",
+    "saas",
+    "conversion"
+  ],
+  "given": [
+    "20,000 visitors reach the pricing page in a month",
+    "12% of them start a free trial",
+    "35% of trials reach activation (create 3 notes in week 1)",
+    "40% of activated trials convert to paid; non-activated trials almost never do"
+  ],
+  "unit": "customers",
+  "min": 0,
+  "max": 1000,
+  "step": 1,
+  "tolerance": 25,
+  "answer": 336,
+  "explanation": "Multiply down the funnel: 20,000 x 12% = 2,400 trials; x 35% = 840 activated; x 40% = 336 paying customers. Seeing it laid out shows where the leverage is. Moving activation from 35% to 45% adds 96 customers a month, the same as finding 5,700 more visitors.",
+  "takeaway": "A funnel is a product of rates: improve the weakest step before buying more traffic.",
+  "keyIdeas": [
+    {
+      "idea": "Multiply the stages",
+      "terms": [
+        "multiply",
+        "times",
+        "product",
+        "funnel",
+        "x 12",
+        "2400",
+        "2 400"
+      ]
+    },
+    {
+      "idea": "Activation is the lever",
+      "terms": [
+        "activation",
+        "activate",
+        "lever",
+        "weakest",
+        "bottleneck"
+      ]
+    }
+  ]
+}

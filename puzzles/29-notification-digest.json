@@ -1,0 +1,395 @@
+{
+  "id": "notification-digest",
+  "type": "variant",
+  "title": "One email or many",
+  "prompt": "Which email setting kept more people subscribed to updates?",
+  "context": "A project-management tool emails people when teammates comment, assign or change tasks. Busy users got 20 or more emails a day. The team tested the default for new workspaces.",
+  "difficulty": 2,
+  "tags": [
+    "notifications",
+    "email",
+    "retention"
+  ],
+  "metric": "Users still subscribed to email updates after 60 days",
+  "variants": [
+    {
+      "label": "A",
+      "name": "An email per event",
+      "detail": "Every comment, assignment and status change sends its own email, as it happens.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Inbox full of single notification emails",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Inbox"
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 70,
+            "on": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 74,
+            "text": "Trellio",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 90,
+            "text": "Ana commented on Launch",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 100,
+            "w": 188
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 118,
+            "on": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 122,
+            "text": "Trellio",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 138,
+            "text": "You were assigned QA pass",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 148,
+            "w": 188
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 166,
+            "on": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 170,
+            "text": "Trellio",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 186,
+            "text": "Status changed to Review",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 196,
+            "w": 188
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 214,
+            "on": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 218,
+            "text": "Trellio",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 234,
+            "text": "Leo commented on Launch",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 244,
+            "w": 188
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 262,
+            "on": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 266,
+            "text": "Trellio",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 282,
+            "text": "Ana mentioned you",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 292,
+            "w": 188
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 310,
+            "on": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 314,
+            "text": "Trellio",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 330,
+            "text": "Due date changed",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 340,
+            "w": 188
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "A daily digest",
+      "detail": "One email at 5pm summarising the day's updates. Mentions and assignments to you are listed first.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Inbox with one daily digest email",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Inbox"
+          },
+          {
+            "t": "dot",
+            "x": 22,
+            "y": 70,
+            "on": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 74,
+            "text": "Trellio",
+            "size": 12,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 90,
+            "text": "Today: 14 updates, 2 for you",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 100,
+            "w": 188
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 122,
+            "text": "Ana Ruiz",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 138,
+            "text": "Re: launch plan",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 148,
+            "w": 188
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 170,
+            "text": "Northbank",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 186,
+            "text": "Your statement is ready",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 196,
+            "w": 188
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 218,
+            "text": "Leo Park",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 234,
+            "text": "Lunch Thursday?",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 244,
+            "w": 188
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 266,
+            "text": "Calendar",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 282,
+            "text": "Design review at 3pm",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 292,
+            "w": 188
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 314,
+            "text": "Ana Ruiz",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 34,
+            "y": 330,
+            "text": "Notes from today",
+            "size": 11,
+            "tone": "muted"
+          },
+          {
+            "t": "rule",
+            "x": 16,
+            "y": 340,
+            "w": 188
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. A flood of near-identical emails teaches people to ignore or filter all of them, and the most annoyed unsubscribe from everything, including the messages that matter. A digest keeps the channel alive at a volume people accept, and putting mentions and assignments first keeps the urgent part useful. For truly urgent events (a direct mention on a deadline) an instant email can stay on.",
+  "takeaway": "Every notification spends attention. Batch the routine, keep instant for the urgent.",
+  "keyIdeas": [
+    {
+      "idea": "Too many emails cause fatigue and unsubscribes",
+      "terms": [
+        "fatigue",
+        "too many",
+        "overload",
+        "noise",
+        "spam",
+        "unsubscribe",
+        "annoy",
+        "flood"
+      ]
+    },
+    {
+      "idea": "Batching keeps the channel useful",
+      "terms": [
+        "batch",
+        "digest",
+        "summary",
+        "bundle",
+        "once a day",
+        "daily"
+      ]
+    },
+    {
+      "idea": "Keep urgent items prominent",
+      "terms": [
+        "urgent",
+        "mention",
+        "priority",
+        "important",
+        "for you",
+        "assigned"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "diluted-lift",
+  "type": "estimate",
+  "title": "The diluted win",
+  "prompt": "By how much does the site's overall conversion rate rise when the feature ships to everyone?",
+  "context": "A travel site tested a new \"price calendar\" on its search page. The test reported a big win. You are asked what it will do to the company-level number.",
+  "difficulty": 3,
+  "tags": [
+    "experimentation",
+    "metrics",
+    "impact"
+  ],
+  "given": [
+    "Baseline conversion: 5% of all visitors book",
+    "Only 25% of visitors ever open the search page where the feature lives",
+    "For those visitors, conversion rose by 8% (relative)",
+    "Nobody else is affected"
+  ],
+  "unit": "%",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "tolerance": 0.3,
+  "answer": 2,
+  "explanation": "The 8% lift applies to a quarter of traffic, so the overall relative lift is 25% x 8% = 2%. Overall conversion goes from 5% to 5.1%. A real win, but a quarter of the size people will quote from the test readout. Always translate a segment-level lift into the top-line metric before you plan around it.",
+  "takeaway": "A lift is only as big as the share of users it touches.",
+  "keyIdeas": [
+    {
+      "idea": "Weight the lift by reach",
+      "terms": [
+        "reach",
+        "share",
+        "25",
+        "quarter",
+        "weight",
+        "proportion",
+        "exposed"
+      ]
+    },
+    {
+      "idea": "Segment lift is not top-line lift",
+      "terms": [
+        "dilut",
+        "overall",
+        "top line",
+        "topline",
+        "company level",
+        "segment"
+      ]
+    }
+  ]
+}

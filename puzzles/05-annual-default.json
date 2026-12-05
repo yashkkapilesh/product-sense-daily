@@ -1,0 +1,247 @@
+{
+  "id": "annual-default",
+  "type": "variant",
+  "title": "The billing toggle",
+  "prompt": "Which pricing page sold more annual plans?",
+  "context": "A design-tool startup tested the billing toggle on its pricing page with new visitors. Prices were the same in both: $15 a month billed monthly, or $12 a month billed yearly ($144).",
+  "difficulty": 1,
+  "tags": [
+    "pricing",
+    "defaults",
+    "saas"
+  ],
+  "metric": "Share of new subscriptions on yearly billing",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Monthly selected",
+      "detail": "The toggle starts on Monthly and shows $15. Visitors switch to Yearly to see the lower monthly equivalent.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Pricing card with monthly billing selected",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Pricing"
+          },
+          {
+            "t": "box",
+            "x": 30,
+            "y": 62,
+            "w": 160,
+            "h": 32,
+            "tone": "fill",
+            "r": 16
+          },
+          {
+            "t": "button",
+            "x": 32,
+            "y": 64,
+            "w": 78,
+            "h": 28,
+            "r": 14,
+            "text": "Monthly",
+            "size": 12
+          },
+          {
+            "t": "button",
+            "x": 110,
+            "y": 64,
+            "w": 78,
+            "h": 28,
+            "r": 14,
+            "text": "Yearly",
+            "tone": "ghost",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 134,
+            "text": "Pro",
+            "size": 15,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 182,
+            "text": "$15",
+            "size": 36,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 88,
+            "y": 182,
+            "text": "/ month",
+            "size": 13,
+            "tone": "muted"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 206,
+            "text": "Billed monthly",
+            "size": 12,
+            "tone": "muted"
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 228,
+            "w": 170,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 300,
+            "w": 188,
+            "h": 38,
+            "text": "Start Pro"
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Yearly selected",
+      "detail": "The toggle starts on Yearly: $12 a month, billed $144 a year, with \"save 20%\" next to the price. Monthly is one tap away.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Pricing card with yearly billing selected",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Pricing"
+          },
+          {
+            "t": "box",
+            "x": 30,
+            "y": 62,
+            "w": 160,
+            "h": 32,
+            "tone": "fill",
+            "r": 16
+          },
+          {
+            "t": "button",
+            "x": 32,
+            "y": 64,
+            "w": 78,
+            "h": 28,
+            "r": 14,
+            "text": "Monthly",
+            "tone": "ghost",
+            "size": 12
+          },
+          {
+            "t": "button",
+            "x": 110,
+            "y": 64,
+            "w": 78,
+            "h": 28,
+            "r": 14,
+            "text": "Yearly",
+            "size": 12
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 134,
+            "text": "Pro",
+            "size": 15,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 182,
+            "text": "$12",
+            "size": 36,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 88,
+            "y": 182,
+            "text": "/ month",
+            "size": 13,
+            "tone": "muted"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 206,
+            "text": "Billed $144 yearly · save 20%",
+            "size": 12,
+            "tone": "muted"
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 228,
+            "w": 170,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 300,
+            "w": 188,
+            "h": 38,
+            "text": "Start Pro"
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. Most people keep whatever is preselected: switching takes effort and the default reads as the recommendation. Showing yearly as a monthly equivalent also anchors the visitor on the lower number. The condition for a default like this to be fair, and to avoid refund requests later, is that the total ($144 billed today) is stated plainly next to the price, as it is here.",
+  "takeaway": "A default is a decision you make for most of your users. Choose it on purpose, and state what it costs.",
+  "keyIdeas": [
+    {
+      "idea": "People stick with the default",
+      "terms": [
+        "default",
+        "preselect",
+        "pre select",
+        "status quo",
+        "inertia",
+        "selected"
+      ]
+    },
+    {
+      "idea": "The monthly equivalent anchors on a lower price",
+      "terms": [
+        "anchor",
+        "cheaper",
+        "lower price",
+        "equivalent",
+        "save",
+        "saving",
+        "discount"
+      ]
+    },
+    {
+      "idea": "The total billed must stay clear",
+      "terms": [
+        "transparen",
+        "total",
+        "refund",
+        "surprise",
+        "clear",
+        "honest"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "puzzles": 30,
+  "counts": {
+    "variant": 10,
+    "estimate": 10,
+    "flaw": 10
+  },
+  "errors": []
+}

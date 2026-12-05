@@ -1,0 +1,164 @@
+{
+  "id": "too-many-fields",
+  "type": "flaw",
+  "title": "A newsletter that wants a lot",
+  "prompt": "What will stop people from signing up here?",
+  "context": "A recipe blog's newsletter sign-up. The team only ever emails people a weekly recipe.",
+  "difficulty": 1,
+  "tags": [
+    "forms",
+    "privacy",
+    "conversion"
+  ],
+  "mock": {
+    "frame": "phone",
+    "w": 240,
+    "h": 420,
+    "title": "A newsletter sign-up form",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 48,
+        "text": "The Weekly Plate"
+      },
+      {
+        "t": "image",
+        "x": 20,
+        "y": 64,
+        "w": 200,
+        "h": 90
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 184,
+        "text": "Get one recipe a week",
+        "size": 16,
+        "bold": true
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 206,
+        "w": 200,
+        "h": 36,
+        "text": "Email address"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 250,
+        "w": 200,
+        "h": 36,
+        "text": "Phone number"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 294,
+        "w": 200,
+        "h": 36,
+        "text": "Date of birth"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 338,
+        "w": 200,
+        "h": 36,
+        "text": "Household income"
+      },
+      {
+        "t": "button",
+        "x": 20,
+        "y": 382,
+        "w": 200,
+        "h": 30,
+        "text": "Subscribe",
+        "size": 12
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 226,
+        "y": 108
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 226,
+        "y": 224
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 226,
+        "y": 312
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 226,
+        "y": 397
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The header image"
+    },
+    {
+      "label": "B",
+      "text": "The email field"
+    },
+    {
+      "label": "C",
+      "text": "The phone, birthday and income fields"
+    },
+    {
+      "label": "D",
+      "text": "The Subscribe button"
+    }
+  ],
+  "answer": 2,
+  "explanation": "C. To send a weekly recipe the blog needs an email address and nothing else. Phone number, date of birth and household income add effort and, worse, raise the question \"why do they want this?\". Every extra field costs sign-ups, and personal ones cost the most. Collecting data you do not need also creates privacy obligations. Ask for the email now; ask for more later, only if it buys the reader something.",
+  "takeaway": "Ask only for what you need now. Every field has a price.",
+  "keyIdeas": [
+    {
+      "idea": "Only email is needed",
+      "terms": [
+        "only email",
+        "just email",
+        "need",
+        "necessary",
+        "unnecessary",
+        "minimum"
+      ]
+    },
+    {
+      "idea": "Personal data raises suspicion",
+      "terms": [
+        "privacy",
+        "personal",
+        "sensitive",
+        "suspicio",
+        "trust",
+        "why do they",
+        "income"
+      ]
+    },
+    {
+      "idea": "Each field adds friction",
+      "terms": [
+        "friction",
+        "too many",
+        "fields",
+        "effort",
+        "long form",
+        "drop off"
+      ]
+    }
+  ]
+}

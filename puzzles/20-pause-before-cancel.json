@@ -1,0 +1,195 @@
+{
+  "id": "pause-before-cancel",
+  "type": "variant",
+  "title": "The cancel page",
+  "prompt": "Which cancel page kept more subscribers paying 90 days later?",
+  "context": "A meal-kit subscription tested its cancel page. In both versions cancelling took one tap, as regulators in several markets expect. Many cancellers said they were travelling or \"too busy right now\".",
+  "difficulty": 2,
+  "tags": [
+    "retention",
+    "subscriptions",
+    "ethics"
+  ],
+  "metric": "Cancel-page visitors still paying after 90 days",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Cancel only",
+      "detail": "A confirmation page with a Cancel subscription button and a \"Keep my plan\" link.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Cancel confirmation page",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Subscription"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 84,
+            "text": "Cancel your plan?",
+            "size": 16,
+            "bold": true
+          },
+          {
+            "t": "lines",
+            "x": 16,
+            "y": 104,
+            "w": 188,
+            "n": 3
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 254,
+            "w": 188,
+            "h": 38,
+            "text": "Cancel subscription",
+            "tone": "danger"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 300,
+            "w": 188,
+            "h": 28,
+            "text": "Keep my plan",
+            "tone": "link",
+            "size": 12
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Offer a pause",
+      "detail": "The same page also offers \"Pause for 1 to 3 months, no charge while paused\", with Cancel subscription just as visible.",
+      "mock": {
+        "frame": "phone",
+        "w": 220,
+        "h": 360,
+        "title": "Cancel page with a pause option",
+        "elements": [
+          {
+            "t": "bar",
+            "y": 0,
+            "h": 44,
+            "text": "Subscription"
+          },
+          {
+            "t": "text",
+            "x": 16,
+            "y": 80,
+            "text": "Before you go",
+            "size": 16,
+            "bold": true
+          },
+          {
+            "t": "box",
+            "x": 16,
+            "y": 96,
+            "w": 188,
+            "h": 104,
+            "tone": "panel"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 122,
+            "text": "Pause instead",
+            "size": 13,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 142,
+            "text": "Skip 1 to 3 months.",
+            "size": 12,
+            "tone": "muted"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 158,
+            "text": "No charge while paused.",
+            "size": 12,
+            "tone": "muted"
+          },
+          {
+            "t": "button",
+            "x": 28,
+            "y": 168,
+            "w": 164,
+            "h": 24,
+            "text": "Pause my plan",
+            "tone": "secondary",
+            "size": 11
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 254,
+            "w": 188,
+            "h": 38,
+            "text": "Cancel subscription",
+            "tone": "danger"
+          },
+          {
+            "t": "button",
+            "x": 16,
+            "y": 300,
+            "w": 188,
+            "h": 28,
+            "text": "Keep my plan",
+            "tone": "link",
+            "size": 12
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. When the reason for leaving is temporary (travel, a busy month), cancelling is a blunt answer to a short problem. A pause fits the real need, so some of those customers come back on their own instead of churning and having to be won back. The pause only counts as a good result because cancel stays one tap and equally visible; hiding or delaying the cancel button would raise short-term numbers and destroy trust.",
+  "takeaway": "Solve the reason people leave, and keep the exit as easy as the entrance.",
+  "keyIdeas": [
+    {
+      "idea": "The reason for leaving is temporary",
+      "terms": [
+        "temporary",
+        "travel",
+        "busy",
+        "reason",
+        "short term",
+        "seasonal"
+      ]
+    },
+    {
+      "idea": "A pause matches the real need",
+      "terms": [
+        "pause",
+        "skip",
+        "downgrade",
+        "alternative",
+        "option"
+      ]
+    },
+    {
+      "idea": "Cancel must stay easy (no dark pattern)",
+      "terms": [
+        "dark pattern",
+        "easy",
+        "trust",
+        "one tap",
+        "visible",
+        "honest",
+        "regulat"
+      ]
+    }
+  ]
+}

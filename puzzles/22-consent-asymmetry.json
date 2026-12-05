@@ -1,0 +1,182 @@
+{
+  "id": "consent-asymmetry",
+  "type": "flaw",
+  "title": "The cookie banner",
+  "prompt": "Which part of this banner would a privacy regulator object to?",
+  "context": "A news site's cookie banner for visitors in Europe. \"Manage settings\" opens a screen where each category has to be switched off one by one.",
+  "difficulty": 2,
+  "tags": [
+    "privacy",
+    "consent",
+    "dark-patterns"
+  ],
+  "mock": {
+    "frame": "desktop",
+    "w": 480,
+    "h": 270,
+    "title": "A news site with a cookie banner",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 40,
+        "text": "The Daily Ledger",
+        "align": "start"
+      },
+      {
+        "t": "text",
+        "x": 400,
+        "y": 25,
+        "text": "World   Business   Tech",
+        "size": 11,
+        "tone": "muted",
+        "align": "middle"
+      },
+      {
+        "t": "image",
+        "x": 20,
+        "y": 56,
+        "w": 260,
+        "h": 110
+      },
+      {
+        "t": "lines",
+        "x": 296,
+        "y": 60,
+        "w": 160,
+        "n": 6
+      },
+      {
+        "t": "box",
+        "x": 0,
+        "y": 178,
+        "w": 480,
+        "h": 92,
+        "tone": "panel",
+        "r": 0
+      },
+      {
+        "t": "text",
+        "x": 34,
+        "y": 204,
+        "text": "We value your privacy",
+        "size": 14,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 34,
+        "y": 222,
+        "text": "We use cookies to improve your experience.",
+        "size": 11,
+        "tone": "muted"
+      },
+      {
+        "t": "text",
+        "x": 34,
+        "y": 238,
+        "text": "Read our cookie policy for details.",
+        "size": 11,
+        "tone": "muted"
+      },
+      {
+        "t": "button",
+        "x": 330,
+        "y": 196,
+        "w": 130,
+        "h": 40,
+        "text": "Accept all"
+      },
+      {
+        "t": "button",
+        "x": 330,
+        "y": 242,
+        "w": 130,
+        "h": 20,
+        "text": "Manage settings",
+        "tone": "faint",
+        "size": 10
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 400,
+        "y": 46
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 318,
+        "y": 230
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 220,
+        "y": 198
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 18,
+        "y": 234
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The site navigation"
+    },
+    {
+      "label": "B",
+      "text": "The two choices offered"
+    },
+    {
+      "label": "C",
+      "text": "The banner heading and text"
+    },
+    {
+      "label": "D",
+      "text": "The cookie policy link"
+    }
+  ],
+  "answer": 1,
+  "explanation": "B. Accepting is one large, high-contrast button; refusing needs a faint \"Manage settings\" link and then several more taps. European regulators have repeatedly said that refusing must be as easy as accepting, with \"Reject all\" offered at the same level as \"Accept all\". Beyond compliance, a banner engineered to extract a yes buys consent that is not worth much and reads as a dark pattern.",
+  "takeaway": "If saying no is harder than saying yes, the consent is not real.",
+  "keyIdeas": [
+    {
+      "idea": "Reject is much harder than accept",
+      "terms": [
+        "reject",
+        "refuse",
+        "asymmetr",
+        "harder",
+        "as easy",
+        "equal",
+        "one click"
+      ]
+    },
+    {
+      "idea": "It is a dark pattern",
+      "terms": [
+        "dark pattern",
+        "manipulat",
+        "nudge",
+        "deceptive",
+        "trick"
+      ]
+    },
+    {
+      "idea": "Regulators require a fair choice",
+      "terms": [
+        "gdpr",
+        "regulat",
+        "compliance",
+        "legal",
+        "law",
+        "europe"
+      ]
+    }
+  ]
+}

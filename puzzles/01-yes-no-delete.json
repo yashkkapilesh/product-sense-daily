@@ -1,0 +1,197 @@
+{
+  "id": "yes-no-delete",
+  "type": "flaw",
+  "title": "Delete the project?",
+  "prompt": "Which part of this delete dialog will cause mistakes?",
+  "context": "A team workspace app. Deleting a project removes its files for everyone and cannot be undone.",
+  "difficulty": 1,
+  "tags": [
+    "dialogs",
+    "copy",
+    "destructive-actions"
+  ],
+  "mock": {
+    "frame": "phone",
+    "w": 240,
+    "h": 420,
+    "title": "A delete confirmation dialog",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 48,
+        "text": "Projects"
+      },
+      {
+        "t": "lines",
+        "x": 16,
+        "y": 72,
+        "w": 208,
+        "n": 3
+      },
+      {
+        "t": "lines",
+        "x": 16,
+        "y": 124,
+        "w": 208,
+        "n": 3
+      },
+      {
+        "t": "lines",
+        "x": 16,
+        "y": 176,
+        "w": 208,
+        "n": 3
+      },
+      {
+        "t": "box",
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 420,
+        "tone": "scrim",
+        "r": 0
+      },
+      {
+        "t": "box",
+        "x": 20,
+        "y": 130,
+        "w": 200,
+        "h": 170,
+        "tone": "line",
+        "r": 12
+      },
+      {
+        "t": "text",
+        "x": 44,
+        "y": 166,
+        "text": "Delete “Q3 Launch”?",
+        "size": 15,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 44,
+        "y": 192,
+        "text": "This removes 48 files for",
+        "size": 12,
+        "tone": "muted"
+      },
+      {
+        "t": "text",
+        "x": 44,
+        "y": 208,
+        "text": "everyone on the team.",
+        "size": 12,
+        "tone": "muted"
+      },
+      {
+        "t": "button",
+        "x": 36,
+        "y": 244,
+        "w": 78,
+        "h": 38,
+        "text": "No",
+        "tone": "secondary"
+      },
+      {
+        "t": "button",
+        "x": 126,
+        "y": 244,
+        "w": 78,
+        "h": 38,
+        "text": "Yes",
+        "tone": "danger"
+      },
+      {
+        "t": "text",
+        "x": 204,
+        "y": 152,
+        "text": "×",
+        "size": 18,
+        "tone": "muted",
+        "align": "middle"
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 24,
+        "y": 160
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 24,
+        "y": 200
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 24,
+        "y": 263
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 222,
+        "y": 132
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The dialog title"
+    },
+    {
+      "label": "B",
+      "text": "The explanation of what gets deleted"
+    },
+    {
+      "label": "C",
+      "text": "The two buttons"
+    },
+    {
+      "label": "D",
+      "text": "The close icon"
+    }
+  ],
+  "answer": 2,
+  "explanation": "C. \"Yes\" and \"No\" make people re-read the question to know what each button does, and with confirmations people click on autopilot. Label buttons with the outcome: \"Delete project\" and \"Keep project\". The title names the project, the text says what is lost and the red styling marks the danger, all good. For something this destructive, also consider asking the person to type the project name, or offering undo.",
+  "takeaway": "Buttons should say what they do. \"Yes\" and \"No\" only make sense if you read the question twice.",
+  "keyIdeas": [
+    {
+      "idea": "Buttons should name the action",
+      "terms": [
+        "verb",
+        "label",
+        "delete project",
+        "keep project",
+        "say what",
+        "action",
+        "specific"
+      ]
+    },
+    {
+      "idea": "People confirm on autopilot",
+      "terms": [
+        "autopilot",
+        "habit",
+        "without reading",
+        "skim",
+        "muscle memory",
+        "quickly"
+      ]
+    },
+    {
+      "idea": "Irreversible actions need extra safety",
+      "terms": [
+        "undo",
+        "irreversible",
+        "type the name",
+        "cannot be undone",
+        "permanent"
+      ]
+    }
+  ]
+}

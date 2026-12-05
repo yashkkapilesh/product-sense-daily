@@ -1,0 +1,165 @@
+{
+  "id": "placeholder-labels",
+  "type": "flaw",
+  "title": "The vanishing labels",
+  "prompt": "What is wrong with this sign-up screen?",
+  "context": "A sales-tool sign-up form on a phone. One field has already been filled in.",
+  "difficulty": 1,
+  "tags": [
+    "forms",
+    "accessibility",
+    "onboarding"
+  ],
+  "mock": {
+    "frame": "phone",
+    "w": 240,
+    "h": 420,
+    "title": "A sign-up form",
+    "elements": [
+      {
+        "t": "bar",
+        "y": 0,
+        "h": 48,
+        "text": "Create account"
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 90,
+        "text": "Start your free trial",
+        "size": 18,
+        "bold": true
+      },
+      {
+        "t": "text",
+        "x": 20,
+        "y": 112,
+        "text": "14 days, no card needed.",
+        "size": 12,
+        "tone": "muted"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 136,
+        "w": 200,
+        "h": 40,
+        "text": "maya@northwind.io",
+        "tone": "ink"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 186,
+        "w": 200,
+        "h": 40,
+        "text": "Full name"
+      },
+      {
+        "t": "input",
+        "x": 20,
+        "y": 236,
+        "w": 200,
+        "h": 40,
+        "text": "Password"
+      },
+      {
+        "t": "button",
+        "x": 20,
+        "y": 300,
+        "w": 200,
+        "h": 44,
+        "text": "Create account"
+      },
+      {
+        "t": "text",
+        "x": 120,
+        "y": 372,
+        "text": "Already have an account? Log in",
+        "size": 12,
+        "tone": "muted",
+        "align": "middle"
+      },
+      {
+        "t": "marker",
+        "text": "A",
+        "x": 226,
+        "y": 84
+      },
+      {
+        "t": "marker",
+        "text": "B",
+        "x": 226,
+        "y": 206
+      },
+      {
+        "t": "marker",
+        "text": "C",
+        "x": 226,
+        "y": 322
+      },
+      {
+        "t": "marker",
+        "text": "D",
+        "x": 226,
+        "y": 368
+      }
+    ]
+  },
+  "options": [
+    {
+      "label": "A",
+      "text": "The heading and trial terms"
+    },
+    {
+      "label": "B",
+      "text": "The three form fields"
+    },
+    {
+      "label": "C",
+      "text": "The Create account button"
+    },
+    {
+      "label": "D",
+      "text": "The log-in link"
+    }
+  ],
+  "answer": 1,
+  "explanation": "B. The fields use placeholder text as their only label. As soon as someone types, the label disappears: the first field now just says \"maya@northwind.io\", and nothing says whether it wanted a work email or a personal one. People cannot check their answers, screen readers may not announce the purpose, and grey placeholder text is often too faint to read. Put a visible label above each field and keep placeholders, if any, for examples.",
+  "takeaway": "A placeholder is not a label. Labels must survive typing.",
+  "keyIdeas": [
+    {
+      "idea": "The label disappears on typing",
+      "terms": [
+        "placeholder",
+        "disappear",
+        "vanish",
+        "label",
+        "once you type",
+        "filled"
+      ]
+    },
+    {
+      "idea": "Hard to check or correct answers",
+      "terms": [
+        "check",
+        "review",
+        "remember",
+        "memory",
+        "correct",
+        "which field"
+      ]
+    },
+    {
+      "idea": "Accessibility and contrast",
+      "terms": [
+        "accessib",
+        "screen reader",
+        "contrast",
+        "faint",
+        "grey",
+        "gray"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "page": 5,
+  "id": "annual-default",
+  "type": "variant",
+  "result": {
+    "outcome": "hit",
+    "points": 3,
+    "choice": 1,
+    "guess": null,
+    "off": null
+  },
+  "answer": 1,
+  "reasoning": {
+    "covered": [
+      "People stick with the default",
+      "The monthly equivalent anchors on a lower price"
+    ],
+    "missed": [
+      "The total billed must stay clear"
+    ],
+    "ratio": 0.6666666666666666,
+    "words": 16
+  },
+  "streak": 5,
+  "share": "Product Sense Daily, page 5 (Sat 5 Dec)\nWhich won: called the winner\n··■□◩■■  5-day streak\ngithub.com/yashkkapilesh/product-sense-daily"
+}

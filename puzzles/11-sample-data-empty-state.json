@@ -1,0 +1,240 @@
+{
+  "id": "sample-data-empty-state",
+  "type": "variant",
+  "title": "The empty dashboard",
+  "prompt": "Which first screen got more new accounts to connect a data source?",
+  "context": "An analytics tool is only useful once a data source is connected. New sign-ups land on the dashboard. The team tested what that dashboard shows before any data exists.",
+  "difficulty": 1,
+  "tags": [
+    "onboarding",
+    "activation",
+    "b2b"
+  ],
+  "metric": "New accounts connecting a source within 7 days",
+  "variants": [
+    {
+      "label": "A",
+      "name": "Blank dashboard",
+      "detail": "An empty dashboard frame with the message \"No data yet\". Data sources are under Settings in the sidebar.",
+      "mock": {
+        "frame": "desktop",
+        "w": 360,
+        "h": 220,
+        "title": "Empty dashboard reading no data yet",
+        "elements": [
+          {
+            "t": "box",
+            "x": 0,
+            "y": 0,
+            "w": 70,
+            "h": 220,
+            "tone": "fill",
+            "r": 0
+          },
+          {
+            "t": "icon",
+            "x": 24,
+            "y": 20,
+            "w": 22
+          },
+          {
+            "t": "icon",
+            "x": 24,
+            "y": 56,
+            "w": 22
+          },
+          {
+            "t": "icon",
+            "x": 24,
+            "y": 92,
+            "w": 22
+          },
+          {
+            "t": "text",
+            "x": 86,
+            "y": 30,
+            "text": "Dashboard",
+            "size": 14,
+            "bold": true
+          },
+          {
+            "t": "box",
+            "x": 86,
+            "y": 46,
+            "w": 258,
+            "h": 158,
+            "tone": "line"
+          },
+          {
+            "t": "text",
+            "x": 215,
+            "y": 130,
+            "text": "No data yet",
+            "size": 13,
+            "tone": "muted",
+            "align": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "label": "B",
+      "name": "Sample data and one step",
+      "detail": "The dashboard is filled with clearly labelled sample data, next to a panel: \"Connect your first source\" with one button.",
+      "mock": {
+        "frame": "desktop",
+        "w": 360,
+        "h": 220,
+        "title": "Dashboard with sample data and a connect panel",
+        "elements": [
+          {
+            "t": "box",
+            "x": 0,
+            "y": 0,
+            "w": 70,
+            "h": 220,
+            "tone": "fill",
+            "r": 0
+          },
+          {
+            "t": "icon",
+            "x": 24,
+            "y": 20,
+            "w": 22
+          },
+          {
+            "t": "icon",
+            "x": 24,
+            "y": 56,
+            "w": 22
+          },
+          {
+            "t": "icon",
+            "x": 24,
+            "y": 92,
+            "w": 22
+          },
+          {
+            "t": "text",
+            "x": 86,
+            "y": 30,
+            "text": "Dashboard",
+            "size": 14,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 236,
+            "y": 30,
+            "text": "Sample data",
+            "size": 10,
+            "tone": "muted",
+            "align": "end"
+          },
+          {
+            "t": "bars",
+            "x": 86,
+            "y": 52,
+            "w": 150,
+            "h": 92,
+            "values": [
+              3,
+              5,
+              4,
+              7,
+              6
+            ]
+          },
+          {
+            "t": "lines",
+            "x": 86,
+            "y": 162,
+            "w": 150,
+            "n": 3
+          },
+          {
+            "t": "box",
+            "x": 250,
+            "y": 46,
+            "w": 96,
+            "h": 130,
+            "tone": "panel"
+          },
+          {
+            "t": "text",
+            "x": 260,
+            "y": 72,
+            "text": "Connect your",
+            "size": 11,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 260,
+            "y": 87,
+            "text": "first source",
+            "size": 11,
+            "bold": true
+          },
+          {
+            "t": "text",
+            "x": 260,
+            "y": 106,
+            "text": "Takes 2 minutes",
+            "size": 10,
+            "tone": "muted"
+          },
+          {
+            "t": "button",
+            "x": 258,
+            "y": 132,
+            "w": 80,
+            "h": 30,
+            "text": "Connect",
+            "size": 11
+          }
+        ]
+      }
+    }
+  ],
+  "answer": 1,
+  "explanation": "B won. A blank screen shows neither what the product will do nor what to do next, so the new user has to go looking in Settings. Sample data shows the payoff (this is what your dashboard will look like) and the panel puts the one activating step in front of them. Label the sample clearly so nobody mistakes it for their own numbers.",
+  "takeaway": "An empty state is an onboarding screen: show the payoff and the next step.",
+  "keyIdeas": [
+    {
+      "idea": "Show the value before the setup work",
+      "terms": [
+        "value",
+        "payoff",
+        "preview",
+        "example",
+        "sample",
+        "what it looks like",
+        "aha"
+      ]
+    },
+    {
+      "idea": "One clear next step",
+      "terms": [
+        "next step",
+        "call to action",
+        "cta",
+        "button",
+        "guide",
+        "prompt",
+        "one step"
+      ]
+    },
+    {
+      "idea": "Hidden setup in Settings is hard to find",
+      "terms": [
+        "settings",
+        "hidden",
+        "find",
+        "discover",
+        "buried",
+        "blank"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+
+  product-sense-daily  Page 5, Saturday 5 December 2026
+
+  Which variant won?  The billing toggle  difficulty 1 of 3
+  Which pricing page sold more annual plans?
+
+  A design-tool startup tested the billing toggle on its pricing page with
+  new visitors. Prices were the same in both: $15 a month billed monthly, or
+  $12 a month billed yearly ($144).
+
+  Decided by: Share of new subscriptions on yearly billing
+
+  A  Monthly selected
+     The toggle starts on Monthly and shows $15. Visitors switch to Yearly
+     to see the lower monthly equivalent.
+
+  B  Yearly selected
+     The toggle starts on Yearly: $12 a month, billed $144 a year, with
+     "save 20%" next to the price. Monthly is one tap away.
+
+  Hit  3 points
+  You chose B, Yearly selected. Right.
+
+  B won. Most people keep whatever is preselected: switching takes effort
+  and the default reads as the recommendation. Showing yearly as a monthly
+  equivalent also anchors the visitor on the lower number. The condition for
+  a default like this to be fair, and to avoid refund requests later, is
+  that the total ($144 billed today) is stated plainly next to the price, as
+  it is here.
+
+  Takeaway: A default is a decision you make for most of your users. Choose
+  it on purpose, and state what it costs.
+
+  Your reasoning covered 2 of 3 key ideas
+    covered  People stick with the default
+    covered  The monthly equivalent anchors on a lower price
+    missed   The total billed must stay clear
+
+  Share
+    Product Sense Daily, page 5 (Sat 5 Dec)
+    Which won: called the winner
+    ··■□◩■■  5-day streak
+    github.com/yashkkapilesh/product-sense-daily
+

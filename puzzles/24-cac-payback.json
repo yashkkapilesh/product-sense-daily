@@ -1,0 +1,49 @@
+{
+  "id": "cac-payback",
+  "type": "estimate",
+  "title": "Paying back acquisition",
+  "prompt": "How many months does it take to earn back the cost of acquiring a customer?",
+  "context": "A team-chat startup is deciding whether to scale paid acquisition.",
+  "difficulty": 2,
+  "tags": [
+    "unit-economics",
+    "growth",
+    "saas"
+  ],
+  "given": [
+    "Customer acquisition cost (CAC): $900",
+    "Average revenue per account: $75 a month",
+    "Gross margin: 75%",
+    "Ignore churn for this estimate"
+  ],
+  "unit": "months",
+  "min": 0,
+  "max": 48,
+  "step": 0.5,
+  "tolerance": 1.5,
+  "answer": 16,
+  "explanation": "Monthly gross profit per customer is $75 x 75% = $56.25. Payback = $900 / $56.25 = 16 months. Using revenue instead of gross profit gives 12 months and makes the channel look a third better than it is. Many SaaS investors look for payback under 12 to 18 months; with real churn, some of these customers leave before they pay back.",
+  "takeaway": "Payback is CAC divided by monthly gross profit, never by revenue.",
+  "keyIdeas": [
+    {
+      "idea": "Divide CAC by monthly gross profit",
+      "terms": [
+        "divide",
+        "56",
+        "gross profit",
+        "margin",
+        "900"
+      ]
+    },
+    {
+      "idea": "Churn makes real payback worse",
+      "terms": [
+        "churn",
+        "leave",
+        "before",
+        "worse",
+        "risk"
+      ]
+    }
+  ]
+}

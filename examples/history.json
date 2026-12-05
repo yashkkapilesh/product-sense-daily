@@ -1,0 +1,6 @@
+{
+  "2026-12-01": { "id": "yes-no-delete", "outcome": "hit", "points": 3, "choice": 2, "onDay": true },
+  "2026-12-02": { "id": "guest-checkout", "outcome": "miss", "points": 0, "choice": 0, "onDay": true },
+  "2026-12-03": { "id": "trial-funnel", "outcome": "near", "points": 1, "guess": 380, "onDay": true },
+  "2026-12-04": { "id": "placeholder-labels", "outcome": "hit", "points": 3, "choice": 1, "onDay": true }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "retention-curve",
+  "type": "estimate",
+  "title": "Six months later",
+  "prompt": "Of 1,000 people who sign up in January, how many are still active at the end of June (month 6)?",
+  "context": "A language-learning app's cohorts follow the same shape every month.",
+  "difficulty": 2,
+  "tags": [
+    "retention",
+    "cohorts",
+    "subscriptions"
+  ],
+  "given": [
+    "80% of a cohort is still active at the end of month 1",
+    "After that, each month keeps 90% of the people active the month before",
+    "Nobody who leaves comes back"
+  ],
+  "unit": "people",
+  "min": 0,
+  "max": 1000,
+  "step": 1,
+  "tolerance": 20,
+  "answer": 472,
+  "explanation": "Month 1: 800. Then multiply by 0.9 five times: 720, 648, 583, 525, 472. The cohort loses its first 20% in a month and the next 33% over five months. The first-month drop is the biggest single loss, which is why onboarding usually beats win-back campaigns.",
+  "takeaway": "Retention compounds. Small monthly losses add up, and the first month sets the ceiling.",
+  "keyIdeas": [
+    {
+      "idea": "Losses compound month after month",
+      "terms": [
+        "compound",
+        "exponent",
+        "0 9",
+        "multiply",
+        "each month",
+        "power"
+      ]
+    },
+    {
+      "idea": "The first month is the biggest drop",
+      "terms": [
+        "first month",
+        "month 1",
+        "onboarding",
+        "early",
+        "initial"
+      ]
+    }
+  ]
+}
