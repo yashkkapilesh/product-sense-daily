@@ -1,0 +1,18 @@
+{
+  "id": "product-sense-daily",
+  "title": "Product Sense Daily",
+  "category": "planning-launch-operations",
+  "summary": "A daily rep for product judgment.",
+  "useCase": "Solve one of 30 rotating product puzzles: choose an experiment winner, estimate a number, or spot a flaw in a drawn interface. Answers and streaks stay local.",
+  "output": "Deterministic feedback, explanations, a local streak, spoiler-free share text and downloadable SVG cards.",
+  "platform": "Browser app + Node CLI",
+  "type": "tool",
+  "rank": -46,
+  "helpers": [],
+  "image": "assets/tools/product-sense-daily-900.webp",
+  "imageAlt": "Conceptual editorial cover for Product Sense Daily.",
+  "repository": "https://github.com/yashkkapilesh/product-sense-daily",
+  "download": "downloads/tools/product-sense-daily-source.zip",
+  "page": "resources/product-sense-daily.html",
+  "launch": "tools/github/product-sense-daily/examples/output/site/"
+}
