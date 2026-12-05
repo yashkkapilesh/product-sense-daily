@@ -84,7 +84,13 @@ const puzzle = puzzleFor(key, PUZZLES);
 let history = loadHistory();
 
 function applyTheme() {
-  const t = localStorage.getItem(THEME);
+  let t = document.documentElement.getAttribute('data-theme');
+  try {
+    const saved = localStorage.getItem(THEME);
+    if (saved === 'dark' || saved === 'light') t = saved;
+  } catch {
+    // Blocked storage must not prevent the puzzle from starting or theme switching.
+  }
   if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
   const dark = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
   $('theme').textContent = dark ? 'Light' : 'Dark';

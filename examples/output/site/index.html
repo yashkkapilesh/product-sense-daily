@@ -184,6 +184,16 @@ footer{border-top:1px solid var(--rule);padding:24px 0 40px;margin-top:48px}
 @media (prefers-reduced-motion:no-preference){.reveal:not([hidden]){animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mk{--m-paper:#1b1b1b;--m-ink:#ececec;--m-muted:#a5a5a5;--m-faint:#6a6a6a;--m-line:#4a4a4a;--m-fill:#2a2a2a;--m-dark:#d8d8d8;--m-accent:#ececec;--m-danger:#ff7b84;--m-on:#ececec}}
 :root[data-theme=dark] .mk{--m-paper:#1b1b1b;--m-ink:#ececec;--m-muted:#a5a5a5;--m-faint:#6a6a6a;--m-line:#4a4a4a;--m-fill:#2a2a2a;--m-dark:#d8d8d8;--m-accent:#ececec;--m-danger:#ff7b84;--m-on:#ececec}
+
+/* Keyboard, touch and long-content polish. Native tool colors and visualizations are retained. */
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+button:disabled{cursor:not-allowed;opacity:.5}
+button,input,select,textarea{font:inherit}
+input:not([type=checkbox]):not([type=radio]):not([type=file]),select{min-height:44px}
+textarea{line-height:1.5}
+@media(max-width:680px){pre{max-width:100%;overflow-x:auto}input,select,textarea{max-width:100%}button{min-height:44px}h1{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{button,input[type=file],.toast{display:none!important}thead{display:table-header-group}}
 .mk{--m-paper:#ffffff;--m-ink:#1a1a1a;--m-muted:#6b6b6b;--m-faint:#b9b9b9;--m-line:#cfcfcf;--m-fill:#efefef;--m-dark:#2b2b2b;--m-accent:#1a1a1a;--m-danger:#c62f3b;--m-mark:#e63946;--m-on:#1a1a1a}.mk .frame{fill:var(--m-paper);stroke:var(--m-ink);stroke-width:1.5}.mk .chrome{fill:var(--m-fill)}.mk .addr{fill:var(--m-paper);stroke:var(--m-line)}.mk .bar{fill:var(--m-fill)}.mk .t-ink,.mk .bt-secondary,.mk .bt-ghost{fill:var(--m-ink)}.mk .t-muted,.mk .ph{fill:var(--m-muted)}.mk .t-faint,.mk .bt-faint,.mk .bt-disabled{fill:var(--m-faint)}.mk .t-danger,.mk .bt-link-danger{fill:var(--m-danger)}.mk .t-onfill,.mk .bt-primary,.mk .bt-danger{fill:var(--m-paper)}.mk .bt-link{fill:var(--m-ink);text-decoration:underline}.mk .ln{fill:var(--m-line)}.mk .b-line,.mk .input,.mk .chk{fill:var(--m-paper);stroke:var(--m-line);stroke-width:1.2}.mk .b-fill,.mk .b-panel,.mk .tabbg{fill:var(--m-fill)}.mk .b-panel{stroke:var(--m-line)}.mk .b-scrim{fill:var(--m-ink);opacity:.38}.mk .b-dark{fill:var(--m-dark)}.mk .b-danger{fill:var(--m-paper);stroke:var(--m-danger);stroke-width:1.5}.mk .btn-primary{fill:var(--m-accent)}.mk .btn-danger{fill:var(--m-danger)}.mk .btn-secondary{fill:var(--m-paper);stroke:var(--m-ink);stroke-width:1.2}.mk .btn-ghost,.mk .btn-link{fill:none}.mk .btn-disabled,.mk .btn-faint{fill:var(--m-fill)}.mk .img{fill:var(--m-fill);stroke:var(--m-line)}.mk .x{stroke:var(--m-line);stroke-width:1}.mk .rule{stroke:var(--m-line);stroke-width:1}.mk .tg-on{fill:var(--m-on)}.mk .tg-off{fill:var(--m-line)}.mk .knob{fill:var(--m-paper)}.mk .chk-on{fill:var(--m-on)}.mk .tick{stroke:var(--m-paper);stroke-width:2;fill:none}.mk .dot-on{fill:var(--m-ink)}.mk .dot-off{fill:var(--m-line)}.mk .icon{fill:var(--m-faint)}.mk .barf{fill:var(--m-dark)}.mk .axis{stroke:var(--m-muted);stroke-width:1}.mk .tab-on{stroke:var(--m-ink);stroke-width:2.5}.mk .mark{fill:var(--m-mark)}.mk .mark-ring{fill:none;stroke:var(--m-paper);stroke-width:2}.mk .mark-t{fill:#111111}</style>
 </head>
 <body>
@@ -1563,7 +1573,13 @@ const puzzle = puzzleFor(key, PUZZLES);
 let history = loadHistory();
 
 function applyTheme() {
-  const t = localStorage.getItem(THEME);
+  let t = document.documentElement.getAttribute('data-theme');
+  try {
+    const saved = localStorage.getItem(THEME);
+    if (saved === 'dark' || saved === 'light') t = saved;
+  } catch {
+    // Blocked storage must not prevent the puzzle from starting or theme switching.
+  }
   if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
   const dark = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
   $('theme').textContent = dark ? 'Light' : 'Dark';
